@@ -30,5 +30,27 @@
 <figure><img src="shadowcd/b_wy6324_v2/f25_5_cand.jpg" loading="lazy"><figcaption>6. Candidates: ratio below 0.75 and not on a vehicle of the current frame, small specks removed (3×3 opening).</figcaption></figure>
 <figure><img src="shadowcd/b_wy6324_v2/f25_6_kept.jpg" loading="lazy"><figcaption>7. Kept: candidate regions that touch a vehicle (within 50 px); each pixel goes to the nearest vehicle.</figcaption></figure>
 </div></section>
+<section class="panel" id="depthwarp"><h2>Warping with DA3 depth instead of the road plane</h2><p class="hint">Same neighbours (up to 18 frames away), three ways of bringing them onto the current frame. DA3 depth of each frame is rescaled so that it matches the road plane on the near road.</p>
+<h3>Frame 7 (neighbour shown: 13; DA3 scale fitted on the road 0.825)</h3><div class="g">
+<figure><img src="shadowcd/b_wy6324_depth/f7_0_current.jpg" loading="lazy"><figcaption>Current frame.</figcaption></figure>
+<figure><img src="shadowcd/b_wy6324_depth/f7_1_neighbour.jpg" loading="lazy"><figcaption>Neighbour, as recorded.</figcaption></figure>
+<figure><img src="shadowcd/b_wy6324_depth/f7_2_plane.jpg" loading="lazy"><figcaption>Road plane + ECC: right on the road, everything above it (poles, signs) is bent.</figcaption></figure>
+<figure><img src="shadowcd/b_wy6324_depth/f7_3_depth.jpg" loading="lazy"><figcaption>DA3 depth: every pixel of the current frame lifted with its own depth and looked up in the neighbour. Poles and signs stay straight. Orange = the neighbour sees something in front of that point (occluded), dark red = its vehicles, purple = outside it.</figcaption></figure>
+<figure><img src="shadowcd/b_wy6324_depth/f7_5_ground.jpg" loading="lazy"><figcaption>Ground mask: DA3 depth within max(0.5 m, 5%) of the road plane.</figcaption></figure>
+<figure><img src="shadowcd/b_wy6324_depth/f7_4_combined.jpg" loading="lazy"><figcaption>Combined: plane warp on ground pixels, depth warp elsewhere.</figcaption></figure>
+<figure><img src="shadowcd/b_wy6324_depth/f7_6_median_plane.jpg" loading="lazy"><figcaption>Per-pixel median, plane + ECC (neighbours where ECC converged).</figcaption></figure>
+<figure><img src="shadowcd/b_wy6324_depth/f7_6_median_depth.jpg" loading="lazy"><figcaption>Per-pixel median, DA3 depth.</figcaption></figure>
+<figure><img src="shadowcd/b_wy6324_depth/f7_6_median_combined.jpg" loading="lazy"><figcaption>Per-pixel median, combined.</figcaption></figure>
+</div><h3>Frame 25 (neighbour shown: 31; DA3 scale fitted on the road 0.955)</h3><div class="g">
+<figure><img src="shadowcd/b_wy6324_depth/f25_0_current.jpg" loading="lazy"><figcaption>Current frame.</figcaption></figure>
+<figure><img src="shadowcd/b_wy6324_depth/f25_1_neighbour.jpg" loading="lazy"><figcaption>Neighbour, as recorded.</figcaption></figure>
+<figure><img src="shadowcd/b_wy6324_depth/f25_2_plane.jpg" loading="lazy"><figcaption>Road plane + ECC: right on the road, everything above it (poles, signs) is bent.</figcaption></figure>
+<figure><img src="shadowcd/b_wy6324_depth/f25_3_depth.jpg" loading="lazy"><figcaption>DA3 depth: every pixel of the current frame lifted with its own depth and looked up in the neighbour. Poles and signs stay straight. Orange = the neighbour sees something in front of that point (occluded), dark red = its vehicles, purple = outside it.</figcaption></figure>
+<figure><img src="shadowcd/b_wy6324_depth/f25_5_ground.jpg" loading="lazy"><figcaption>Ground mask: DA3 depth within max(0.5 m, 5%) of the road plane.</figcaption></figure>
+<figure><img src="shadowcd/b_wy6324_depth/f25_4_combined.jpg" loading="lazy"><figcaption>Combined: plane warp on ground pixels, depth warp elsewhere.</figcaption></figure>
+<figure><img src="shadowcd/b_wy6324_depth/f25_6_median_plane.jpg" loading="lazy"><figcaption>Per-pixel median, plane + ECC (neighbours where ECC converged).</figcaption></figure>
+<figure><img src="shadowcd/b_wy6324_depth/f25_6_median_depth.jpg" loading="lazy"><figcaption>Per-pixel median, DA3 depth.</figcaption></figure>
+<figure><img src="shadowcd/b_wy6324_depth/f25_6_median_combined.jpg" loading="lazy"><figcaption>Per-pixel median, combined.</figcaption></figure>
+</div></section>
 <section class="panel"><h2>Known limits</h2><p class="hint">A queue of vehicles in one lane keeps that road shadowed in most frames (one car's shadow is replaced by the next), so the median can be dark there and the shadow cancels. Vehicles without a mask (e.g. the dark car driving ahead of us) are not blanked and, moving with the camera, end up in the median. The warp is only right for points on the road plane: kerbs, poles and the pavement edge produce false changes.</p></section>
 </main></body></html>

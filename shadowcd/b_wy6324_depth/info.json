@@ -1,0 +1,16 @@
+{
+ "7": {
+  "neighbour_shown": 13,
+  "neighbours": 19,
+  "plane_ok": 13,
+  "da3_scale": 0.825,
+  "ground_frac": 0.238
+ },
+ "25": {
+  "neighbour_shown": 31,
+  "neighbours": 27,
+  "plane_ok": 19,
+  "da3_scale": 0.955,
+  "ground_frac": 0.346
+ }
+}
