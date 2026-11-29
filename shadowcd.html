@@ -30,6 +30,8 @@
 <figure><img src="shadowcd/b_wy6324_v2/f25_5_cand.jpg" loading="lazy"><figcaption>6. Candidates: ratio below 0.75 and not on a vehicle of the current frame, small specks removed (3×3 opening).</figcaption></figure>
 <figure><img src="shadowcd/b_wy6324_v2/f25_6_kept.jpg" loading="lazy"><figcaption>7. Kept: candidate regions that touch a vehicle (within 50 px); each pixel goes to the nearest vehicle.</figcaption></figure>
 </div></section>
+<section class="panel" id="depthvid"><h2>Whole clip with DA3-depth warping</h2><p class="hint">Every training frame: neighbours up to 18 frames away lifted with the (road-rescaled) DA3 depth of the current frame and looked up in each neighbour, occlusion test, vehicles blanked; per-pixel median = reconstruction of the empty scene. Shadow = darker than 75% of the median, on ground pixels only, touching a vehicle. 38 frames in ~1 min (8 processes × 2 threads). Panels: current | median | brightness ratio | kept shadow.</p>
+<video src="shadowcd/b_wy6324_depthvid/steps.mp4" poster="shadowcd/b_wy6324_depthvid/steps.jpg" controls muted loop playsinline preload="none" style="width:100%;max-width:1280px;border-radius:4px;background:#000"></video></section>
 <section class="panel" id="depthwarp"><h2>Warping with DA3 depth instead of the road plane</h2><p class="hint">Same neighbours (up to 18 frames away), three ways of bringing them onto the current frame. DA3 depth of each frame is rescaled so that it matches the road plane on the near road.</p>
 <h3>Frame 7 (neighbour shown: 13; DA3 scale fitted on the road 0.825)</h3><div class="g">
 <figure><img src="shadowcd/b_wy6324_depth/f7_0_current.jpg" loading="lazy"><figcaption>Current frame.</figcaption></figure>
