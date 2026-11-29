@@ -20,6 +20,9 @@
 </div></section>
 <section class="panel"><h2>Without LiDAR (DA3 instead)</h2><p class="hint">LiDAR gives the road plane and says which pixels are ground. Replacing it with DA3:</p>
 <div class="tablewrap"><table><thead><tr><th>Scene</th><th class=num>Agreement with the LiDAR version (IoU)</th><th>Verdict</th></tr></thead><tbody>
-<tr><td>Waymo 1738 (highway)</td><td class=num>0.90</td><td>same</td></tr><tr><td>PandaSet 123</td><td class=num>0.76</td><td>close</td></tr><tr><td>Waymo 6324 (kerbs, poles)</td><td class=num>0.48</td><td>worse: kerbs and pole bases taken as ground</td></tr></tbody></table></div></section>
+<tr><td>Waymo 1738 (highway)</td><td class=num>0.90</td><td>same</td></tr><tr><td>PandaSet 123</td><td class=num>0.76</td><td>close</td></tr><tr><td>Waymo 6324 (kerbs, poles)</td><td class=num>0.48</td><td>worse: kerbs and pole bases taken as ground</td></tr></tbody></table></div><p class="hint">Each video: original | with LiDAR | without LiDAR. Detection only (before the trajectory prior).</p><div class="vg">
+<figure><video src="shadowmasks/b_wy1738_lidarcmp.mp4" poster="shadowmasks/b_wy1738_lidarcmp.jpg" controls muted loop playsinline preload="none"></video><figcaption>Waymo 1738 (IoU 0.90)</figcaption></figure>
+<figure><video src="shadowmasks/b_pa123_lidarcmp.mp4" poster="shadowmasks/b_pa123_lidarcmp.jpg" controls muted loop playsinline preload="none"></video><figcaption>PandaSet 123 (IoU 0.76)</figcaption></figure>
+<figure><video src="shadowmasks/b_wy6324_lidarcmp.mp4" poster="shadowmasks/b_wy6324_lidarcmp.jpg" controls muted loop playsinline preload="none"></video><figcaption>Waymo 6324 (IoU 0.48)</figcaption></figure></div></section>
 <p class="hint">Technical details and every intermediate step: <a href="shadowcd.html">shadow change detection (details)</a>.</p>
 </main></body></html>
