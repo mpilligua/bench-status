@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Dynamic Shadows</title><link rel="stylesheet" href="style.css">
+<style>.vg{display:grid;grid-template-columns:1fr;gap:14px} .vg video{width:100%;border-radius:4px;background:#000;display:block} .vg figcaption{font-weight:600;margin:4px 0 0} ol li{margin:4px 0} td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}</style></head>
+<body><header><div class="wrap"><h1>Dynamic shadows</h1>
+<p class="sub"><a href="index.html">← Benchmark status</a> · goal: mask the moving vehicles and their moving shadows when training the static background. Shadows that never change (poles, trees, parked cars) are left in the background on purpose.</p></div></header>
+<main class="wrap">
+<section class="panel"><h2>How</h2><ol>
+<li><b>Align</b> every neighbouring frame onto the current one through the road plane, refined on the road (vehicles excluded).</li>
+<li><b>Reference</b> = for each road pixel, its clear state over the clip (80th percentile of the aligned frames). A shadow that is always there stays in the reference and never fires.</li>
+<li><b>Detect</b> = road pixels clearly darker than the reference, grown into a solid region next to each moving vehicle; regions much bigger than their vehicle, or far from every vehicle, are dropped.</li>
+<li><b>Trajectory prior</b> = while a vehicle drives straight its shadow keeps one shape (in the vehicle's frame), which fills the frames where detection is weak.</li></ol></section>
+<section class="panel"><h2>Results (6 of 14 scenes)</h2><p class="hint">Each video: original | detected | with the trajectory prior. Red = vehicle, cyan = dynamic shadow. Training frames only.</p><div class="vg">
+<figure><video src="shadowmasks/b_wy1738_v3.mp4" poster="shadowmasks/b_wy1738_v3.jpg" controls muted loop playsinline preload="none"></video><figcaption>Waymo 1738</figcaption></figure>
+<figure><video src="shadowmasks/b_wy6324_v3.mp4" poster="shadowmasks/b_wy6324_v3.jpg" controls muted loop playsinline preload="none"></video><figcaption>Waymo 6324</figcaption></figure>
+<figure><video src="shadowmasks/b_tsbd14_v3.mp4" poster="shadowmasks/b_tsbd14_v3.jpg" controls muted loop playsinline preload="none"></video><figcaption>TruckScenes bd14</figcaption></figure>
+<figure><video src="shadowmasks/b_nu0286_v3.mp4" poster="shadowmasks/b_nu0286_v3.jpg" controls muted loop playsinline preload="none"></video><figcaption>nuScenes 0286</figcaption></figure>
+<figure><video src="shadowmasks/b_ki0004_v3.mp4" poster="shadowmasks/b_ki0004_v3.jpg" controls muted loop playsinline preload="none"></video><figcaption>KITTI 0004</figcaption></figure>
+<figure><video src="shadowmasks/b_pa123_v3.mp4" poster="shadowmasks/b_pa123_v3.jpg" controls muted loop playsinline preload="none"></video><figcaption>PandaSet 123</figcaption></figure>
+</div></section>
+<section class="panel"><h2>Without LiDAR (DA3 instead)</h2><p class="hint">LiDAR gives the road plane and says which pixels are ground. Replacing it with DA3:</p>
+<div class="tablewrap"><table><thead><tr><th>Scene</th><th class=num>Agreement with the LiDAR version (IoU)</th><th>Verdict</th></tr></thead><tbody>
+<tr><td>Waymo 1738 (highway)</td><td class=num>0.90</td><td>same</td></tr><tr><td>PandaSet 123</td><td class=num>0.76</td><td>close</td></tr><tr><td>Waymo 6324 (kerbs, poles)</td><td class=num>0.48</td><td>worse: kerbs and pole bases taken as ground</td></tr></tbody></table></div></section>
+<p class="hint">Technical details and every intermediate step: <a href="shadowcd.html">shadow change detection (details)</a>.</p>
+</main></body></html>
