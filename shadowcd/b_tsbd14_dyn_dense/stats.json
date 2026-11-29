@@ -10,31 +10,31 @@
    "frames": 118
   },
   "3": {
-   "frames": 583
+   "frames": 589
   },
   "5": {
-   "frames": 0
+   "frames": 736
   },
   "6": {
-   "frames": 0
+   "frames": 741
   },
   "7": {
-   "frames": 0
+   "frames": 507
   },
   "9": {
-   "frames": 481
+   "frames": 478
   },
   "10": {
-   "frames": 236
+   "frames": 1050
   },
   "11": {
-   "frames": 2131
+   "frames": 2497
   },
   "13": {
    "frames": 715
   },
   "14": {
-   "frames": 105
+   "frames": 114
   },
   "15": {
    "frames": 0
@@ -55,25 +55,25 @@
    "frames": 698
   },
   "23": {
-   "frames": 1119
+   "frames": 1116
   },
   "25": {
    "frames": 1633
   },
   "26": {
-   "frames": 694
+   "frames": 2998
   },
   "27": {
-   "frames": 212
+   "frames": 947
   },
   "29": {
-   "frames": 547
+   "frames": 572
   },
   "30": {
-   "frames": 158
+   "frames": 1689
   },
   "31": {
-   "frames": 2545
+   "frames": 2678
   },
   "33": {
    "frames": 0
@@ -103,19 +103,19 @@
    "frames": 0
   },
   "45": {
-   "frames": 209
+   "frames": 210
   },
   "46": {
    "frames": 257
   },
   "47": {
-   "frames": 0
+   "frames": 161
   },
   "49": {
    "frames": 0
   }
  },
  "total_px": {
-  "frames": 12696
+  "frames": 20759
  }
 }
