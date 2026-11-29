@@ -1,7 +1,7 @@
 {
  "per_frame": {
   "0": {
-   "frames": 10269
+   "frames": 10188
   },
   "1": {
    "frames": 11119
@@ -22,49 +22,49 @@
    "frames": 15761
   },
   "9": {
-   "frames": 24870
+   "frames": 23462
   },
   "10": {
    "frames": 22597
   },
   "11": {
-   "frames": 15799
+   "frames": 14205
   },
   "13": {
-   "frames": 23074
+   "frames": 21365
   },
   "14": {
    "frames": 20893
   },
   "15": {
-   "frames": 25153
+   "frames": 25120
   },
   "17": {
-   "frames": 5687
+   "frames": 5469
   },
   "18": {
-   "frames": 9991
+   "frames": 8632
   },
   "19": {
-   "frames": 7144
+   "frames": 6035
   },
   "21": {
-   "frames": 34884
+   "frames": 15327
   },
   "22": {
-   "frames": 45587
+   "frames": 12918
   },
   "23": {
-   "frames": 68989
+   "frames": 17083
   },
   "25": {
-   "frames": 12406
+   "frames": 11222
   },
   "26": {
-   "frames": 13346
+   "frames": 12652
   },
   "27": {
-   "frames": 16993
+   "frames": 16921
   },
   "29": {
    "frames": 16485
@@ -76,28 +76,28 @@
    "frames": 12920
   },
   "33": {
-   "frames": 7076
+   "frames": 7010
   },
   "34": {
-   "frames": 3746
+   "frames": 3692
   },
   "35": {
-   "frames": 6817
+   "frames": 6545
   },
   "37": {
-   "frames": 12716
+   "frames": 12667
   },
   "38": {
-   "frames": 12433
+   "frames": 11311
   },
   "39": {
-   "frames": 12297
+   "frames": 11768
   },
   "41": {
-   "frames": 16417
+   "frames": 16172
   },
   "42": {
-   "frames": 17005
+   "frames": 16999
   },
   "43": {
    "frames": 15194
@@ -106,16 +106,16 @@
    "frames": 30620
   },
   "46": {
-   "frames": 43346
+   "frames": 37586
   },
   "47": {
-   "frames": 43099
+   "frames": 32283
   },
   "49": {
-   "frames": 75423
+   "frames": 43683
   }
  },
  "total_px": {
-  "frames": 757592
+  "frames": 593340
  }
 }

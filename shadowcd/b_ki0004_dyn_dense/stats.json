@@ -13,58 +13,58 @@
    "frames": 1889
   },
   "5": {
-   "frames": 2866
+   "frames": 2817
   },
   "6": {
-   "frames": 8046
+   "frames": 2921
   },
   "7": {
-   "frames": 20074
+   "frames": 3842
   },
   "9": {
-   "frames": 112630
+   "frames": 8924
   },
   "10": {
-   "frames": 127024
+   "frames": 13217
   },
   "11": {
-   "frames": 131599
+   "frames": 6670
   },
   "13": {
-   "frames": 139708
+   "frames": 2218
   },
   "14": {
-   "frames": 141467
+   "frames": 2063
   },
   "15": {
-   "frames": 143526
+   "frames": 1454
   },
   "17": {
-   "frames": 138784
+   "frames": 1122
   },
   "18": {
-   "frames": 152898
+   "frames": 20279
   },
   "19": {
-   "frames": 148514
+   "frames": 16567
   },
   "21": {
-   "frames": 122273
+   "frames": 11709
   },
   "22": {
-   "frames": 116984
+   "frames": 13213
   },
   "23": {
-   "frames": 95155
+   "frames": 10385
   },
   "25": {
-   "frames": 5575
+   "frames": 2926
   },
   "26": {
-   "frames": 6034
+   "frames": 3565
   },
   "27": {
-   "frames": 5106
+   "frames": 3402
   },
   "29": {
    "frames": 3608
@@ -116,6 +116,6 @@
   }
  },
  "total_px": {
-  "frames": 1655643
+  "frames": 164674
  }
 }
