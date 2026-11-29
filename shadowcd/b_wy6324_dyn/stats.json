@@ -1,199 +1,121 @@
 {
  "per_frame": {
   "0": {
-   "frames": 7641,
-   "da3": 6801,
-   "lidar": 6646
+   "frames": 7641
   },
   "1": {
-   "frames": 5431,
-   "da3": 4849,
-   "lidar": 6791
+   "frames": 5431
   },
   "2": {
-   "frames": 5145,
-   "da3": 4428,
-   "lidar": 7391
+   "frames": 5145
   },
   "3": {
-   "frames": 4973,
-   "da3": 3396,
-   "lidar": 5810
+   "frames": 4973
   },
   "5": {
-   "frames": 3104,
-   "da3": 1981,
-   "lidar": 2379
+   "frames": 3104
   },
   "6": {
-   "frames": 6180,
-   "da3": 3158,
-   "lidar": 2881
+   "frames": 6180
   },
   "7": {
-   "frames": 10937,
-   "da3": 3251,
-   "lidar": 4649
+   "frames": 10937
   },
   "9": {
-   "frames": 14963,
-   "da3": 2698,
-   "lidar": 9301
+   "frames": 14963
   },
   "10": {
-   "frames": 14473,
-   "da3": 1178,
-   "lidar": 10210
+   "frames": 14473
   },
   "11": {
-   "frames": 5020,
-   "da3": 2215,
-   "lidar": 3389
+   "frames": 5020
   },
   "13": {
-   "frames": 11797,
-   "da3": 6442,
-   "lidar": 8187
+   "frames": 11797
   },
   "14": {
-   "frames": 14672,
-   "da3": 6701,
-   "lidar": 10446
+   "frames": 14672
   },
   "15": {
-   "frames": 16340,
-   "da3": 8148,
-   "lidar": 12818
+   "frames": 16340
   },
   "17": {
-   "frames": 772,
-   "da3": 545,
-   "lidar": 321
+   "frames": 772
   },
   "18": {
-   "frames": 1014,
-   "da3": 747,
-   "lidar": 394
+   "frames": 1014
   },
   "19": {
-   "frames": 1006,
-   "da3": 565,
-   "lidar": 521
+   "frames": 1006
   },
   "21": {
-   "frames": 1794,
-   "da3": 1554,
-   "lidar": 486
+   "frames": 1794
   },
   "22": {
-   "frames": 2277,
-   "da3": 3316,
-   "lidar": 792
+   "frames": 2277
   },
   "23": {
-   "frames": 2888,
-   "da3": 4113,
-   "lidar": 1079
+   "frames": 2888
   },
   "25": {
-   "frames": 3523,
-   "da3": 3059,
-   "lidar": 2626
+   "frames": 3523
   },
   "26": {
-   "frames": 3981,
-   "da3": 4867,
-   "lidar": 3555
+   "frames": 3981
   },
   "27": {
-   "frames": 4275,
-   "da3": 6377,
-   "lidar": 5338
+   "frames": 4275
   },
   "29": {
-   "frames": 9016,
-   "da3": 13315,
-   "lidar": 11244
+   "frames": 9016
   },
   "30": {
-   "frames": 8043,
-   "da3": 12029,
-   "lidar": 9692
+   "frames": 8043
   },
   "31": {
-   "frames": 6720,
-   "da3": 11312,
-   "lidar": 9355
+   "frames": 6720
   },
   "33": {
-   "frames": 1835,
-   "da3": 10184,
-   "lidar": 4286
+   "frames": 1835
   },
   "34": {
-   "frames": 396,
-   "da3": 1368,
-   "lidar": 384
+   "frames": 396
   },
   "35": {
-   "frames": 1109,
-   "da3": 1806,
-   "lidar": 799
+   "frames": 1109
   },
   "37": {
-   "frames": 2587,
-   "da3": 2966,
-   "lidar": 1848
+   "frames": 2587
   },
   "38": {
-   "frames": 4366,
-   "da3": 4213,
-   "lidar": 3333
+   "frames": 4366
   },
   "39": {
-   "frames": 6146,
-   "da3": 5888,
-   "lidar": 4984
+   "frames": 6146
   },
   "41": {
-   "frames": 9886,
-   "da3": 9577,
-   "lidar": 8162
+   "frames": 9886
   },
   "42": {
-   "frames": 10051,
-   "da3": 8537,
-   "lidar": 8007
+   "frames": 10051
   },
   "43": {
-   "frames": 9199,
-   "da3": 8094,
-   "lidar": 7294
+   "frames": 9199
   },
   "45": {
-   "frames": 16541,
-   "da3": 11385,
-   "lidar": 9010
+   "frames": 16541
   },
   "46": {
-   "frames": 20619,
-   "da3": 14178,
-   "lidar": 7900
+   "frames": 20619
   },
   "47": {
-   "frames": 26171,
-   "da3": 18641,
-   "lidar": 8612
+   "frames": 26171
   },
   "49": {
-   "frames": 29832,
-   "da3": 42359,
-   "lidar": 14297
+   "frames": 29832
   }
  },
  "total_px": {
-  "frames": 304723,
-  "da3": 256241,
-  "lidar": 215217
+  "frames": 304723
  }
 }
