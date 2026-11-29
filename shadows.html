@@ -10,27 +10,23 @@
 <li><b>Reference</b> = for each road pixel, its clear state over the clip (80th percentile of the aligned frames). A shadow that is always there stays in the reference and never fires.</li>
 <li><b>Detect</b> = road pixels clearly darker than the reference, grown into a solid region next to each moving vehicle; regions much bigger than their vehicle, or far from every vehicle, are dropped.</li>
 <li><b>Trajectory prior</b> = while a vehicle drives straight its shadow keeps one shape (in the vehicle's frame), which fills the frames where detection is weak.</li></ol></section>
-<section class="panel"><h2>Results (14 of 14 scenes)</h2><p class="hint">No LiDAR anywhere: road plane and ground from DA3 (DA3 ground points of all frames pooled, one plane per frame fitted on them), vehicle trajectories with motion priors fitted without LiDAR. Each video: original | detected | with the trajectory prior. Red = vehicle, cyan = dynamic shadow. Training frames only.</p><div class="vg">
-<figure><video src="shadowmasks/b_wy1738_v3_nl.mp4" poster="shadowmasks/b_wy1738_v3_nl.jpg" controls muted loop playsinline preload="none"></video><figcaption>Waymo 1738</figcaption></figure>
-<figure><video src="shadowmasks/b_wy1331_v3_nl.mp4" poster="shadowmasks/b_wy1331_v3_nl.jpg" controls muted loop playsinline preload="none"></video><figcaption>Waymo 1331</figcaption></figure>
-<figure><video src="shadowmasks/b_wy6324_v3_nl.mp4" poster="shadowmasks/b_wy6324_v3_nl.jpg" controls muted loop playsinline preload="none"></video><figcaption>Waymo 6324</figcaption></figure>
-<figure><video src="shadowmasks/b_wy1357_v3_nl.mp4" poster="shadowmasks/b_wy1357_v3_nl.jpg" controls muted loop playsinline preload="none"></video><figcaption>Waymo 1357</figcaption></figure>
-<figure><video src="shadowmasks/b_tsf644_v3_nl.mp4" poster="shadowmasks/b_tsf644_v3_nl.jpg" controls muted loop playsinline preload="none"></video><figcaption>TruckScenes f644</figcaption></figure>
-<figure><video src="shadowmasks/b_tsbd14_v3_nl.mp4" poster="shadowmasks/b_tsbd14_v3_nl.jpg" controls muted loop playsinline preload="none"></video><figcaption>TruckScenes bd14</figcaption></figure>
-<figure><video src="shadowmasks/b_ts3f54_v3_nl.mp4" poster="shadowmasks/b_ts3f54_v3_nl.jpg" controls muted loop playsinline preload="none"></video><figcaption>TruckScenes 3f54</figcaption></figure>
-<figure><video src="shadowmasks/b_tsea5f_v3_nl.mp4" poster="shadowmasks/b_tsea5f_v3_nl.jpg" controls muted loop playsinline preload="none"></video><figcaption>TruckScenes ea5f</figcaption></figure>
-<figure><video src="shadowmasks/b_nu0286_v3_nl.mp4" poster="shadowmasks/b_nu0286_v3_nl.jpg" controls muted loop playsinline preload="none"></video><figcaption>nuScenes 0286</figcaption></figure>
-<figure><video src="shadowmasks/b_nu0792_v3_nl.mp4" poster="shadowmasks/b_nu0792_v3_nl.jpg" controls muted loop playsinline preload="none"></video><figcaption>nuScenes 0792</figcaption></figure>
-<figure><video src="shadowmasks/b_ki0004_v3_nl.mp4" poster="shadowmasks/b_ki0004_v3_nl.jpg" controls muted loop playsinline preload="none"></video><figcaption>KITTI 0004</figcaption></figure>
-<figure><video src="shadowmasks/b_ki0020_v3_nl.mp4" poster="shadowmasks/b_ki0020_v3_nl.jpg" controls muted loop playsinline preload="none"></video><figcaption>KITTI 0020</figcaption></figure>
-<figure><video src="shadowmasks/b_pa123_v3_nl.mp4" poster="shadowmasks/b_pa123_v3_nl.jpg" controls muted loop playsinline preload="none"></video><figcaption>PandaSet 123</figcaption></figure>
-<figure><video src="shadowmasks/b_pa102_v3_nl.mp4" poster="shadowmasks/b_pa102_v3_nl.jpg" controls muted loop playsinline preload="none"></video><figcaption>PandaSet 102</figcaption></figure>
+<section class="panel"><h2>Results: with LiDAR vs without LiDAR (14 of 14 scenes)</h2><p class="hint">Each video, top row: with LiDAR (road plane and ground from the LiDAR points). Bottom row: without LiDAR anywhere (road plane and ground from DA3, DA3 ground points of all frames pooled; vehicle trajectories fitted without LiDAR). Panels: original | detected | with the trajectory prior. Red = vehicle, cyan = dynamic shadow. Training frames only.</p><div class="vg">
+<figure><video src="shadowmasks/b_wy1738_l14.mp4" poster="shadowmasks/b_wy1738_l14.jpg" controls muted loop playsinline preload="none"></video><figcaption>Waymo 1738</figcaption></figure>
+<figure><video src="shadowmasks/b_wy1331_l14.mp4" poster="shadowmasks/b_wy1331_l14.jpg" controls muted loop playsinline preload="none"></video><figcaption>Waymo 1331</figcaption></figure>
+<figure><video src="shadowmasks/b_wy6324_l14.mp4" poster="shadowmasks/b_wy6324_l14.jpg" controls muted loop playsinline preload="none"></video><figcaption>Waymo 6324</figcaption></figure>
+<figure><video src="shadowmasks/b_wy1357_l14.mp4" poster="shadowmasks/b_wy1357_l14.jpg" controls muted loop playsinline preload="none"></video><figcaption>Waymo 1357</figcaption></figure>
+<figure><video src="shadowmasks/b_tsf644_l14.mp4" poster="shadowmasks/b_tsf644_l14.jpg" controls muted loop playsinline preload="none"></video><figcaption>TruckScenes f644</figcaption></figure>
+<figure><video src="shadowmasks/b_tsbd14_l14.mp4" poster="shadowmasks/b_tsbd14_l14.jpg" controls muted loop playsinline preload="none"></video><figcaption>TruckScenes bd14</figcaption></figure>
+<figure><video src="shadowmasks/b_ts3f54_l14.mp4" poster="shadowmasks/b_ts3f54_l14.jpg" controls muted loop playsinline preload="none"></video><figcaption>TruckScenes 3f54</figcaption></figure>
+<figure><video src="shadowmasks/b_tsea5f_l14.mp4" poster="shadowmasks/b_tsea5f_l14.jpg" controls muted loop playsinline preload="none"></video><figcaption>TruckScenes ea5f</figcaption></figure>
+<figure><video src="shadowmasks/b_nu0286_l14.mp4" poster="shadowmasks/b_nu0286_l14.jpg" controls muted loop playsinline preload="none"></video><figcaption>nuScenes 0286</figcaption></figure>
+<figure><video src="shadowmasks/b_nu0792_l14.mp4" poster="shadowmasks/b_nu0792_l14.jpg" controls muted loop playsinline preload="none"></video><figcaption>nuScenes 0792</figcaption></figure>
+<figure><video src="shadowmasks/b_ki0004_l14.mp4" poster="shadowmasks/b_ki0004_l14.jpg" controls muted loop playsinline preload="none"></video><figcaption>KITTI 0004</figcaption></figure>
+<figure><video src="shadowmasks/b_ki0020_l14.mp4" poster="shadowmasks/b_ki0020_l14.jpg" controls muted loop playsinline preload="none"></video><figcaption>KITTI 0020</figcaption></figure>
+<figure><video src="shadowmasks/b_pa123_l14.mp4" poster="shadowmasks/b_pa123_l14.jpg" controls muted loop playsinline preload="none"></video><figcaption>PandaSet 123</figcaption></figure>
+<figure><video src="shadowmasks/b_pa102_l14.mp4" poster="shadowmasks/b_pa102_l14.jpg" controls muted loop playsinline preload="none"></video><figcaption>PandaSet 102</figcaption></figure>
 </div></section>
-<section class="panel"><h2>Without LiDAR (DA3 instead)</h2><p class="hint">LiDAR gives the road plane and says which pixels are ground. Replacing it with DA3:</p>
-<div class="tablewrap"><table><thead><tr><th>Scene</th><th class=num>Agreement with the LiDAR version (IoU)</th><th>Verdict</th></tr></thead><tbody>
-<tr><td>Waymo 1738 (highway)</td><td class=num>0.90</td><td>same</td></tr><tr><td>PandaSet 123</td><td class=num>0.76</td><td>close</td></tr><tr><td>Waymo 6324 (kerbs, poles)</td><td class=num>0.48</td><td>worse: kerbs and pole bases taken as ground</td></tr></tbody></table></div><p class="hint">Each video: original | with LiDAR | without LiDAR. Detection only (before the trajectory prior).</p><div class="vg">
-<figure><video src="shadowmasks/b_wy1738_lidarcmp.mp4" poster="shadowmasks/b_wy1738_lidarcmp.jpg" controls muted loop playsinline preload="none"></video><figcaption>Waymo 1738 (IoU 0.90)</figcaption></figure>
-<figure><video src="shadowmasks/b_pa123_lidarcmp.mp4" poster="shadowmasks/b_pa123_lidarcmp.jpg" controls muted loop playsinline preload="none"></video><figcaption>PandaSet 123 (IoU 0.76)</figcaption></figure>
-<figure><video src="shadowmasks/b_wy6324_lidarcmp.mp4" poster="shadowmasks/b_wy6324_lidarcmp.jpg" controls muted loop playsinline preload="none"></video><figcaption>Waymo 6324 (IoU 0.48)</figcaption></figure></div></section>
+<section class="panel"><h2>LiDAR vs DA3, in numbers (detection only)</h2><div class="tablewrap"><table><thead><tr><th>Scene</th><th class=num>Agreement with the LiDAR version (IoU)</th><th>Verdict</th></tr></thead><tbody>
+<tr><td>Waymo 1738 (highway)</td><td class=num>0.90</td><td>same</td></tr><tr><td>PandaSet 123</td><td class=num>0.76</td><td>close</td></tr><tr><td>Waymo 6324 (kerbs, poles)</td><td class=num>0.48</td><td>worse: kerbs and pole bases taken as ground</td></tr></tbody></table></div></section>
 <p class="hint">Technical details and every intermediate step: <a href="shadowcd.html">shadow change detection (details)</a>.</p>
 </main></body></html>
