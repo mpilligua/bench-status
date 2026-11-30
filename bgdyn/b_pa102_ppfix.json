@@ -1,0 +1,1 @@
+{"scene": "b_pa102", "psnr_before": 19.21, "psnr_after": 20.81, "ssim_before": 0.577, "ssim_after": 0.69, "lpips_before": 0.387, "lpips_after": 0.31, "image": "/home/maria/scratch/bench_site/site/bgdyn/b_pa102_ppfix.jpg"}
