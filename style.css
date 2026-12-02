@@ -63,6 +63,7 @@ tr.scene.open td { background: var(--run-bg); }
 tr.mean td { font-weight: 600; border-top: 2px solid var(--line); }
 tr.detail td { background: var(--bg); padding: 14px; }
 .det { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 16px; }
+.det.one { grid-template-columns: minmax(0, 1fr); }
 @media (max-width: 860px) { .det { grid-template-columns: 1fr; } }
 .det video { width: 100%; border-radius: 8px; background: #000; }
 .det table { min-width: 0; font-size: 13px; }
