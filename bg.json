@@ -1,0 +1,329 @@
+{
+ "updated": "2026-11-27 07:27 UTC",
+ "methods": [
+  {
+   "key": "adgs",
+   "name": "AD-GS",
+   "iters": "60k, background only"
+  },
+  {
+   "key": "idsplat",
+   "name": "IDSplat",
+   "iters": "30k, background only"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b_wy1738",
+   "dataset": "Waymo",
+   "speed": "fast",
+   "short": "1738",
+   "frames": 50,
+   "held": 12,
+   "cells": {
+    "adgs": {
+     "status": "done",
+     "m": {
+      "psnr": 23.16
+     }
+    },
+    "idsplat": {
+     "status": "done",
+     "m": {
+      "psnr": 23.02
+     }
+    }
+   },
+   "video": "bgcmp/b_wy1738.mp4",
+   "thumb": "media/b_wy1738_thumb.jpg"
+  },
+  {
+   "id": "b_wy1331",
+   "dataset": "Waymo",
+   "speed": "fast",
+   "short": "1331",
+   "frames": 50,
+   "held": 12,
+   "cells": {
+    "adgs": {
+     "status": "todo"
+    },
+    "idsplat": {
+     "status": "done",
+     "m": {
+      "psnr": 24.88
+     }
+    }
+   },
+   "video": "bgdyn/b_wy1331_idsplat.mp4",
+   "thumb": "media/b_wy1331_thumb.jpg"
+  },
+  {
+   "id": "b_wy6324",
+   "dataset": "Waymo",
+   "speed": "slow",
+   "short": "6324",
+   "frames": 50,
+   "held": 12,
+   "cells": {
+    "adgs": {
+     "status": "done",
+     "m": {
+      "psnr": 24.31
+     }
+    },
+    "idsplat": {
+     "status": "done",
+     "m": {
+      "psnr": 23.75
+     }
+    }
+   },
+   "video": "bgcmp/b_wy6324.mp4",
+   "thumb": "media/b_wy6324_thumb.jpg"
+  },
+  {
+   "id": "b_wy1357",
+   "dataset": "Waymo",
+   "speed": "slow",
+   "short": "1357",
+   "frames": 50,
+   "held": 12,
+   "cells": {
+    "adgs": {
+     "status": "todo"
+    },
+    "idsplat": {
+     "status": "done",
+     "m": {
+      "psnr": 25.73
+     }
+    }
+   },
+   "video": "bgdyn/b_wy1357_idsplat.mp4",
+   "thumb": "media/b_wy1357_thumb.jpg"
+  },
+  {
+   "id": "b_tsf644",
+   "dataset": "TruckScenes",
+   "speed": "fast",
+   "short": "f644",
+   "frames": 50,
+   "held": 12,
+   "cells": {
+    "adgs": {
+     "status": "todo"
+    },
+    "idsplat": {
+     "status": "done",
+     "m": {
+      "psnr": 24.2
+     }
+    }
+   },
+   "video": "bgdyn/b_tsf644_idsplat.mp4",
+   "thumb": "media/b_tsf644_thumb.jpg"
+  },
+  {
+   "id": "b_tsbd14",
+   "dataset": "TruckScenes",
+   "speed": "fast",
+   "short": "bd14",
+   "frames": 50,
+   "held": 12,
+   "cells": {
+    "adgs": {
+     "status": "todo"
+    },
+    "idsplat": {
+     "status": "done",
+     "m": {
+      "psnr": 25.18
+     }
+    }
+   },
+   "video": "bgdyn/b_tsbd14_idsplat.mp4",
+   "thumb": "media/b_tsbd14_thumb.jpg"
+  },
+  {
+   "id": "b_ts3f54",
+   "dataset": "TruckScenes",
+   "speed": "slow",
+   "short": "3f54",
+   "frames": 50,
+   "held": 12,
+   "cells": {
+    "adgs": {
+     "status": "done",
+     "m": {
+      "psnr": 24.01
+     }
+    },
+    "idsplat": {
+     "status": "done",
+     "m": {
+      "psnr": 23.5
+     }
+    }
+   },
+   "video": "bgcmp/b_ts3f54.mp4",
+   "thumb": "media/b_ts3f54_thumb.jpg"
+  },
+  {
+   "id": "b_tsea5f",
+   "dataset": "TruckScenes",
+   "speed": "slow",
+   "short": "ea5f",
+   "frames": 50,
+   "held": 12,
+   "cells": {
+    "adgs": {
+     "status": "done",
+     "m": {
+      "psnr": 19.11
+     }
+    },
+    "idsplat": {
+     "status": "done",
+     "m": {
+      "psnr": 19.26
+     }
+    }
+   },
+   "video": "bgcmp/b_tsea5f.mp4",
+   "thumb": "media/b_tsea5f_thumb.jpg"
+  },
+  {
+   "id": "b_nu0286",
+   "dataset": "nuScenes",
+   "speed": "slow",
+   "short": "0286",
+   "frames": 57,
+   "held": 14,
+   "cells": {
+    "adgs": {
+     "status": "todo"
+    },
+    "idsplat": {
+     "status": "done",
+     "m": {
+      "psnr": 18.83
+     }
+    }
+   },
+   "video": "bgdyn/b_nu0286_idsplat.mp4",
+   "thumb": "media/b_nu0286_thumb.jpg"
+  },
+  {
+   "id": "b_nu0792",
+   "dataset": "nuScenes",
+   "speed": "slow",
+   "short": "0792",
+   "frames": 58,
+   "held": 14,
+   "cells": {
+    "adgs": {
+     "status": "todo"
+    },
+    "idsplat": {
+     "status": "done",
+     "m": {
+      "psnr": 27.5
+     }
+    }
+   },
+   "video": "bgdyn/b_nu0792_idsplat.mp4",
+   "thumb": "media/b_nu0792_thumb.jpg"
+  },
+  {
+   "id": "b_ki0004",
+   "dataset": "KITTI",
+   "speed": "slow",
+   "short": "0004",
+   "frames": 50,
+   "held": 12,
+   "cells": {
+    "adgs": {
+     "status": "todo"
+    },
+    "idsplat": {
+     "status": "done",
+     "m": {
+      "psnr": 19.12
+     }
+    }
+   },
+   "video": "bgdyn/b_ki0004_idsplat.mp4",
+   "thumb": "media/b_ki0004_thumb.jpg"
+  },
+  {
+   "id": "b_ki0020",
+   "dataset": "KITTI",
+   "speed": "slow",
+   "short": "0020",
+   "frames": 50,
+   "held": 12,
+   "cells": {
+    "adgs": {
+     "status": "todo"
+    },
+    "idsplat": {
+     "status": "done",
+     "m": {
+      "psnr": 16.88
+     }
+    }
+   },
+   "video": "bgdyn/b_ki0020_idsplat.mp4",
+   "thumb": "media/b_ki0020_thumb.jpg"
+  },
+  {
+   "id": "b_pa123",
+   "dataset": "PandaSet",
+   "speed": "slow",
+   "short": "123",
+   "frames": 80,
+   "held": 19,
+   "cells": {
+    "adgs": {
+     "status": "done",
+     "m": {
+      "psnr": 21.01
+     }
+    },
+    "idsplat": {
+     "status": "done",
+     "m": {
+      "psnr": 20.76
+     }
+    }
+   },
+   "video": "bgcmp/b_pa123.mp4",
+   "thumb": "media/b_pa123_thumb.jpg"
+  },
+  {
+   "id": "b_pa102",
+   "dataset": "PandaSet",
+   "speed": "slow",
+   "short": "102",
+   "frames": 80,
+   "held": 19,
+   "cells": {
+    "adgs": {
+     "status": "done",
+     "m": {
+      "psnr": 20.81
+     }
+    },
+    "idsplat": {
+     "status": "done",
+     "m": {
+      "psnr": 20.64
+     }
+    }
+   },
+   "video": "bgcmp/b_pa102.mp4",
+   "thumb": "media/b_pa102_thumb.jpg"
+  }
+ ]
+}
