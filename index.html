@@ -5,13 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Benchmark Status</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <header>
   <div class="wrap">
     <h1>Benchmark status</h1>
-    <p class="sub">Dynamic driving-scene reconstruction · 14 scenes · <span id="updated"></span> · <a href="matcher.html">Matcher ablation</a> · <a href="background.html">Background training</a> · <a href="shadows.html">Dynamic shadows</a> · <a href="masks.html">Training masks →</a></p>
   </div>
 </header>
 <main class="wrap">
@@ -19,10 +18,9 @@
   <section class="panel">
     <div class="bar">
       <h2>Accuracy per scene</h2>
+      <div class="legend big" id="ovlegend"></div>
     </div>
-    <p class="hint">PSNR in dB. Bar: held-out views. Dot above it: the same model on its own training views. The stem between them is the generalisation gap.</p>
     <div class="ovwrap"><svg id="ovchart" class="ovchart"></svg></div>
-    <div class="legend big" id="ovlegend"></div>
   </section>
   <section class="panel">
     <div class="bar">
@@ -33,11 +31,17 @@
     <div class="tablewrap"><table id="tbl"></table></div>
     <p class="proto" id="protocol"></p>
   </section>
-  <section class="panel">
+  <section class="panel" id="missingpanel">
     <h2>Still missing</h2>
     <div id="missing"></div>
   </section>
 </main>
+<footer class="pagefoot">
+  <div class="wrap">
+    <nav><a href="matcher.html">Matcher ablation</a><a href="background.html">Background training</a><a href="shadows.html">Dynamic shadows</a><a href="masks.html">Training masks</a></nav>
+    <span id="updated"></span>
+  </div>
+</footer>
 <script src="app.js"></script>
 </body>
 </html>
