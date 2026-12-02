@@ -24,13 +24,15 @@
     "adgs": {
      "status": "done",
      "m": {
-      "psnr": 23.16
+      "psnr": 28.386,
+      "train_psnr": 34.584
      }
     },
     "idsplat": {
      "status": "done",
      "m": {
-      "psnr": 23.02
+      "psnr": 27.745,
+      "train_psnr": 33.485
      }
     }
    },
@@ -51,7 +53,8 @@
     "idsplat": {
      "status": "done",
      "m": {
-      "psnr": 24.88
+      "psnr": 31.403,
+      "train_psnr": 33.314
      }
     }
    },
@@ -69,13 +72,15 @@
     "adgs": {
      "status": "done",
      "m": {
-      "psnr": 24.31
+      "psnr": 29.959,
+      "train_psnr": 33.29
      }
     },
     "idsplat": {
      "status": "done",
      "m": {
-      "psnr": 23.75
+      "psnr": 27.675,
+      "train_psnr": 30.399
      }
     }
    },
@@ -96,7 +101,8 @@
     "idsplat": {
      "status": "done",
      "m": {
-      "psnr": 25.73
+      "psnr": 28.872,
+      "train_psnr": 33.476
      }
     }
    },
@@ -117,7 +123,8 @@
     "idsplat": {
      "status": "done",
      "m": {
-      "psnr": 24.2
+      "psnr": 25.8,
+      "train_psnr": 31.448
      }
     }
    },
@@ -138,7 +145,8 @@
     "idsplat": {
      "status": "done",
      "m": {
-      "psnr": 25.18
+      "psnr": 26.372,
+      "train_psnr": 29.835
      }
     }
    },
@@ -156,13 +164,15 @@
     "adgs": {
      "status": "done",
      "m": {
-      "psnr": 24.01
+      "psnr": 29.175,
+      "train_psnr": 33.076
      }
     },
     "idsplat": {
      "status": "done",
      "m": {
-      "psnr": 23.5
+      "psnr": 27.575,
+      "train_psnr": 29.908
      }
     }
    },
@@ -180,13 +190,15 @@
     "adgs": {
      "status": "done",
      "m": {
-      "psnr": 19.11
+      "psnr": 21.22,
+      "train_psnr": 31.034
      }
     },
     "idsplat": {
      "status": "done",
      "m": {
-      "psnr": 19.26
+      "psnr": 21.19,
+      "train_psnr": 29.67
      }
     }
    },
@@ -207,7 +219,8 @@
     "idsplat": {
      "status": "done",
      "m": {
-      "psnr": 18.83
+      "psnr": 28.232,
+      "train_psnr": 30.642
      }
     }
    },
@@ -228,7 +241,8 @@
     "idsplat": {
      "status": "done",
      "m": {
-      "psnr": 27.5
+      "psnr": 28.762,
+      "train_psnr": 31.563
      }
     }
    },
@@ -249,7 +263,8 @@
     "idsplat": {
      "status": "done",
      "m": {
-      "psnr": 19.12
+      "psnr": 24.766,
+      "train_psnr": 28.43
      }
     }
    },
@@ -270,7 +285,8 @@
     "idsplat": {
      "status": "done",
      "m": {
-      "psnr": 16.88
+      "psnr": 23.953,
+      "train_psnr": 25.431
      }
     }
    },
@@ -288,13 +304,15 @@
     "adgs": {
      "status": "done",
      "m": {
-      "psnr": 21.01
+      "psnr": 27.778,
+      "train_psnr": 29.635
      }
     },
     "idsplat": {
      "status": "done",
      "m": {
-      "psnr": 20.76
+      "psnr": 25.969,
+      "train_psnr": 28.414
      }
     }
    },
@@ -312,13 +330,15 @@
     "adgs": {
      "status": "done",
      "m": {
-      "psnr": 20.81
+      "psnr": 24.935,
+      "train_psnr": 29.701
      }
     },
     "idsplat": {
      "status": "done",
      "m": {
-      "psnr": 20.64
+      "psnr": 24.414,
+      "train_psnr": 28.844
      }
     }
    },
