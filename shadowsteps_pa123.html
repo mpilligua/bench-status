@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Shadow Masks PandaSet</title>
+<link rel="stylesheet" href="style.css?v=2">
+<style>
+.steps { display: flex; flex-direction: column; gap: 14px; }
+.step { position: relative; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; overflow: hidden; line-height: 0; }
+.step img { width: 100%; height: auto; display: block; }
+.step .n { position: absolute; top: 10px; left: 10px; z-index: 1;
+  font: 600 13px/1 ui-monospace, Consolas, monospace; color: #fff;
+  background: rgba(16, 20, 28, .82); border-radius: 5px;
+  width: 26px; height: 26px; display: grid; place-items: center; }
+@media (min-width: 900px) {
+  .steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Shadow masks</h1>
+  </div>
+</header>
+<main class="wrap">
+  <section class="panel">
+    <div class="steps">
+      <figure class="step"><span class="n">1</span><img src="shadowcd/b_pa123_v2/f19_0_current.jpg" alt="" loading="lazy"></figure>
+      <figure class="step"><span class="n">2</span><img src="shadowcd/b_pa123_v2/f19_1_warp0.jpg" alt="" loading="lazy"></figure>
+      <figure class="step"><span class="n">3</span><img src="shadowcd/b_pa123_v2/f19_2_count.jpg" alt="" loading="lazy"></figure>
+      <figure class="step"><span class="n">4</span><img src="shadowcd/b_pa123_v2/f19_3_median.jpg" alt="" loading="lazy"></figure>
+      <figure class="step"><span class="n">5</span><img src="shadowcd/b_pa123_v2/f19_4_ratio.jpg" alt="" loading="lazy"></figure>
+      <figure class="step"><span class="n">6</span><img src="shadowcd/b_pa123_v2/f19_5_cand.jpg" alt="" loading="lazy"></figure>
+      <figure class="step"><span class="n">7</span><img src="shadowcd/b_pa123_v2/f19_6_kept.jpg" alt="" loading="lazy"></figure>
+      <figure class="step"><span class="n">8</span><img src="shadowcd/b_pa123_dyn_dense_nolidar/f19.jpg" alt="" loading="lazy"></figure>
+    </div>
+  </section>
+</main>
+<footer class="pagefoot">
+  <div class="wrap">
+    <nav><a href="index.html">Benchmark status</a><a href="background.html">Background training</a><a href="matcher.html">Matcher ablation</a><a href="shadowcd.html">Details</a><a href="shadowsteps.html">Waymo 6324</a><a href="masks.html">Training masks</a></nav>
+  </div>
+</footer>
+</body>
+</html>
