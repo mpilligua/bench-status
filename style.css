@@ -68,7 +68,7 @@ tr.detail td { background: var(--bg); padding: 14px; }
 .det table { min-width: 0; font-size: 13px; }
 .det th, .det td { padding: 5px 6px; }
 .note { border-left: 3px solid var(--fail); background: var(--fail-bg); padding: 8px 10px; border-radius: 4px; font-size: 13px; margin-top: 8px; }
-.chart { width: 100%; height: 170px; }
+.chart { width: 100%; height: 200px; }
 .chart text { fill: var(--muted); font-size: 10px; }
 .chart .grid { stroke: var(--line); }
 .ovwrap { overflow-x: auto; }
