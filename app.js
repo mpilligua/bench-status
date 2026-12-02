@@ -22,8 +22,96 @@ async function load() {
   document.getElementById("protocol").textContent = DATA.protocol;
   renderMetricButtons();
   renderSummary();
+  renderOverview();
   renderTable();
   renderMissing();
+}
+
+const SVGNS = "http://www.w3.org/2000/svg";
+const sel = (tag, attrs = {}, txt) => {
+  const e = document.createElementNS(SVGNS, tag);
+  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+  if (txt != null) e.textContent = txt;
+  return e;
+};
+const DS_SHORT = { Waymo: "Wy", TruckScenes: "TS", nuScenes: "nu", KITTI: "KI", PandaSet: "Pa" };
+
+// Held-out PSNR per scene as zero-based bars, with the training-view PSNR as a dot
+// above each bar and a stem marking the generalisation gap between the two.
+function renderOverview() {
+  const svg = document.getElementById("ovchart");
+  svg.textContent = "";
+  const scenes = DATA.scenes;
+  const methods = DATA.methods;
+  const W = 1140, H = 360, PL = 46, PR = 12, PT = 18, PB = 58;
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  svg.setAttribute("preserveAspectRatio", "xMidYMid meet");
+
+  const trainOf = (c) => (c.status === "done" && c.m ? c.m.train_psnr : null);
+  const valOf = (c) => (c.status === "done" && c.m ? c.m.psnr : null);
+  const all = [];
+  for (const s of scenes) for (const m of methods) {
+    const c = s.cells[m.key];
+    for (const v of [trainOf(c), valOf(c)]) if (v != null) all.push(v);
+  }
+  if (!all.length) return;
+  const top = Math.ceil(Math.max(...all) / 5) * 5;           // bars are zero-based: no truncated axis
+  const Y = (v) => H - PB - (v / top) * (H - PT - PB);
+
+  for (let t = 0; t <= top; t += 5) {
+    svg.append(sel("line", { x1: PL, x2: W - PR, y1: Y(t), y2: Y(t), class: "grid" }));
+    svg.append(sel("text", { x: PL - 8, y: Y(t) + 4, "text-anchor": "end" }, String(t)));
+  }
+  svg.append(sel("text", { x: 4, y: PT + 2, class: "ylab" }, "PSNR dB"));
+
+  const span = (W - PL - PR) / scenes.length;
+  const bw = Math.min(26, (span - 14) / methods.length);
+  scenes.forEach((s, si) => {
+    const gx = PL + si * span;
+    const groupW = bw * methods.length + 5 * (methods.length - 1);
+    const x0 = gx + (span - groupW) / 2;
+    methods.forEach((m, mi) => {
+      const c = s.cells[m.key];
+      const val = valOf(c), tr = trainOf(c);
+      const col = `var(--s${mi + 1})`;
+      const x = x0 + mi * (bw + 5);
+      const g = sel("g", { class: "gb" });
+      if (val == null) {
+        g.append(sel("text", { x: x + bw / 2, y: H - PB - 6, "text-anchor": "middle",
+          transform: `rotate(-90 ${x + bw / 2} ${H - PB - 6})` }, STATUS_LABEL[c.status]));
+      } else {
+        if (tr != null) {
+          g.append(sel("line", { x1: x + bw / 2, x2: x + bw / 2, y1: Y(val), y2: Y(tr),
+            stroke: col, "stroke-width": 3, opacity: "0.35", "stroke-linecap": "round" }));
+        }
+        g.append(sel("rect", { x, y: Y(val), width: bw, height: H - PB - Y(val),
+          rx: 3, fill: col, class: "bar" }));
+        if (tr != null) {
+          g.append(sel("circle", { cx: x + bw / 2, cy: Y(tr), r: 4.5, fill: col,
+            stroke: "var(--card)", "stroke-width": 2 }));
+        }
+        g.append(sel("title", {}, `${s.dataset} ${s.short} · ${m.name}\nheld-out ${val.toFixed(2)} dB`
+          + (tr != null ? `\ntrain ${tr.toFixed(2)} dB\ngap ${(tr - val).toFixed(2)} dB` : "")));
+      }
+      svg.append(g);
+    });
+    svg.append(sel("text", { x: gx + span / 2, y: H - PB + 18, "text-anchor": "middle", class: "sc-id" }, s.short));
+    svg.append(sel("text", { x: gx + span / 2, y: H - PB + 32, "text-anchor": "middle", class: "dsband" },
+      DS_SHORT[s.dataset] || s.dataset));
+  });
+  svg.append(sel("line", { x1: PL, x2: W - PR, y1: H - PB, y2: H - PB, class: "axis" }));
+  svg.append(sel("line", { x1: PL, x2: PL, y1: PT, y2: H - PB, class: "axis" }));
+
+  const leg = document.getElementById("ovlegend");
+  leg.innerHTML = "";
+  DATA.methods.forEach((m, i) => {
+    leg.append(el("span", {},
+      el("i", { class: "key", style: `background:var(--s${i + 1})` }),
+      `${m.name} held-out`));
+    leg.append(el("span", {},
+      el("i", { class: "keydot", style: `background:var(--s${i + 1})` }),
+      `${m.name} train`));
+  });
 }
 
 function renderMetricButtons() {

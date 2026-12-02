@@ -1,14 +1,14 @@
 :root {
   --bg: #f6f7f9; --card: #ffffff; --ink: #1c2330; --muted: #667085; --line: #e3e6ec;
   --done: #1f8a5b; --done-bg: #e6f4ed; --run: #2f6fdb; --run-bg: #e7efff; --queue: #8a93a3; --queue-bg: #f0f2f5;
-  --fail: #c2412d; --fail-bg: #fbe9e6; --best: #fff3c4; --accent: #2f6fdb;
+  --fail: #c2412d; --fail-bg: #fbe9e6; --best: #cdeedb; --accent: #2f6fdb;
   --s1: #2f6fdb; --s2: #d9822b; --s3: #7a4cc2;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #12151b; --card: #1a1f27; --ink: #e6e9ef; --muted: #98a2b3; --line: #2a313c;
     --done: #4cc38a; --done-bg: #173226; --run: #6f9cf0; --run-bg: #1b2740; --queue: #8a93a3; --queue-bg: #22272f;
-    --fail: #f07a66; --fail-bg: #3a1f1b; --best: #3d3618; --accent: #6f9cf0;
+    --fail: #f07a66; --fail-bg: #3a1f1b; --best: #1d4231; --accent: #6f9cf0;
     --s1: #6f9cf0; --s2: #f0a35c; --s3: #b28cf0;
   }
 }
@@ -70,6 +70,18 @@ tr.detail td { background: var(--bg); padding: 14px; }
 .chart { width: 100%; height: 170px; }
 .chart text { fill: var(--muted); font-size: 10px; }
 .chart .grid { stroke: var(--line); }
+.ovwrap { overflow-x: auto; }
+.ovchart { width: 100%; min-width: 880px; height: 360px; display: block; }
+.ovchart text { fill: var(--muted); font-size: 11px; }
+.ovchart .grid { stroke: var(--line); }
+.ovchart .axis { stroke: var(--muted); }
+.ovchart .sc-id { fill: var(--ink); font-size: 11.5px; font-weight: 600; }
+.ovchart .ylab { fill: var(--muted); font-size: 10px; letter-spacing: .06em; }
+.ovchart g.gb:hover rect.bar { stroke: var(--ink); stroke-width: 1.5; }
+.ovchart rect.bar { stroke: var(--card); stroke-width: 1; }
+.ovchart .dsband { fill: var(--muted); font-size: 10px; letter-spacing: .05em; }
+.legend.big i.key { display: inline-block; width: 11px; height: 11px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+.legend.big i.keydot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; border: 2px solid var(--card); box-sizing: content-box; }
 #missing ul { margin: 6px 0 0; padding-left: 18px; }
 #missing li { margin: 3px 0; }
 #missing .grp { margin-top: 10px; font-weight: 600; }
