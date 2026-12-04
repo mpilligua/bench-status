@@ -20,16 +20,22 @@ Two input routes
 ----------------
   --renders   a directory of rendered frames, full resolution. Use this.
   --video     a bgcmp-style mosaic to read a panel out of. Only for when the
-              renders are gone. The 640 px panels read about +1.55 dB high
-              against the same frames at native resolution (measured on
-              b_wy1738 AD-GS), so numbers from the two routes are NOT
-              comparable with each other.
+              renders are gone, and only for held-out.
 
-The values currently in bg.json for "AD-GS (old preprocessing)" and "IDSplat"
-came from the --video route, offset included. Scoring a new run with --renders
-and putting it in the same table will show that 1.55 dB as if it were a result.
-Either rescore the old runs from their renders, or say which route each column
-used.
+The --video route has two regimes, measured against native renders of the same
+four AD-GS runs (pa102, ts3f54, tsea5f, wy6324):
+
+  below ~30 dB   reads 0.0 to +1.6 dB high. The 640 px panels average away some
+                 of the error. Usable, and the bias is bounded.
+  above ~32 dB   reads low and increasingly so: -1.2 dB at a true 32.3, -1.7 at
+                 35.0, -4.2 at 37.5. JPEG and H.264 cannot carry an error that
+                 small, so what comes back is the codec, not the model. The
+                 implied noise floor is 35-38 dB, matching a direct measurement
+                 of 37.74 dB on b_wy1738.
+
+So it is not a fixed offset and must not be corrected with one. Background
+held-out scores sit at 19-29 dB and survive the video; background train scores
+sit at 29-37 dB and do not. Score train from renders or leave it out.
 
 Usage
 -----
