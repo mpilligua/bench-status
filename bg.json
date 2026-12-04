@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 23:04 UTC",
+ "updated": "2026-12-04 23:12 UTC",
  "methods": [
   {
    "key": "adgs",
@@ -45,7 +45,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 85.2,
+     "progress": 93.3,
      "where": "A100 gpu018",
      "since": "21:27 UTC"
     }
@@ -138,10 +138,12 @@
      "route": "video"
     },
     "adgs_fix": {
-     "status": "running",
-     "progress": 97.4,
-     "where": "A100 gpu009",
-     "since": "21:03 UTC"
+     "status": "done",
+     "route": "renders",
+     "m": {
+      "psnr": 29.133,
+      "train_psnr": 36.436
+     }
     }
    },
    "video": "bgdyn/b_wy1357_idsplat.mp4",
@@ -271,7 +273,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 89.6,
+     "progress": 97.5,
      "where": "A100 gpu002",
      "since": "21:24 UTC"
     }
@@ -465,7 +467,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 92.0,
+     "progress": 98.6,
      "where": "A100 gpu010",
      "since": "21:06 UTC"
     }
