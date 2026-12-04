@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 22:43 UTC",
+ "updated": "2026-12-04 23:04 UTC",
  "methods": [
   {
    "key": "adgs",
@@ -45,7 +45,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 65.5,
+     "progress": 85.2,
      "where": "A100 gpu018",
      "since": "21:27 UTC"
     }
@@ -110,9 +110,9 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 48.0,
-     "where": "A100 gpu022",
-     "since": "21:37 UTC"
+     "progress": 51.7,
+     "where": "A100 gpu011",
+     "since": "22:48 UTC"
     }
    },
    "video": "bgcmp/b_wy6324.mp4",
@@ -139,7 +139,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 79.3,
+     "progress": 97.4,
      "where": "A100 gpu009",
      "since": "21:03 UTC"
     }
@@ -234,10 +234,12 @@
      "route": "video"
     },
     "adgs_fix": {
-     "status": "running",
-     "progress": 82.1,
-     "where": "A100 gpu002",
-     "since": "21:22 UTC"
+     "status": "done",
+     "route": "renders",
+     "m": {
+      "psnr": 29.875,
+      "train_psnr": 37.702
+     }
     }
    },
    "video": "bgcmp/b_ts3f54.mp4",
@@ -269,7 +271,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 69.6,
+     "progress": 89.6,
      "where": "A100 gpu002",
      "since": "21:24 UTC"
     }
@@ -463,7 +465,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 75.4,
+     "progress": 92.0,
      "where": "A100 gpu010",
      "since": "21:06 UTC"
     }
