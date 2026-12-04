@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 21:06 UTC",
+ "updated": "2026-12-04 21:16 UTC",
  "methods": [
   {
    "key": "adgs",
@@ -133,7 +133,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 2.4,
+     "progress": 11.0,
      "where": "A100 gpu009",
      "since": "21:03 UTC"
     }
@@ -193,7 +193,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 84.2,
+     "progress": 94.1,
      "where": "A100 gpu029",
      "since": "19:39 UTC"
     }
@@ -226,7 +226,10 @@
      "route": "video"
     },
     "adgs_fix": {
-     "status": "queued"
+     "status": "running",
+     "progress": 6.2,
+     "where": "A100 gpu010",
+     "since": "21:09 UTC"
     }
    },
    "video": "bgcmp/b_ts3f54.mp4",
@@ -315,7 +318,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 85.8,
+     "progress": 97.2,
      "where": "A100 gpu022",
      "since": "19:50 UTC"
     }
@@ -343,10 +346,12 @@
      "route": "video"
     },
     "adgs_fix": {
-     "status": "running",
-     "progress": 90.8,
-     "where": "A100 gpu023",
-     "since": "20:06 UTC"
+     "status": "done",
+     "route": "renders",
+     "m": {
+      "psnr": 23.566,
+      "train_psnr": 33.92
+     }
     }
    },
    "video": "bgdyn/b_ki0004_idsplat.mp4",
@@ -373,7 +378,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 74.8,
+     "progress": 90.0,
      "where": "A100 gpu021",
      "since": "20:20 UTC"
     }
@@ -407,7 +412,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 29.6,
+     "progress": 36.8,
      "where": "A100 interactive",
      "since": "20:31 UTC"
     }
@@ -441,7 +446,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 0.2,
+     "progress": 8.4,
      "where": "A100 gpu010",
      "since": "21:06 UTC"
     }
