@@ -107,7 +107,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 0.0,
+     "progress": 0.3,
      "where": "A100 gpu010",
      "since": "21:26 UTC"
     }
@@ -136,7 +136,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 19.4,
+     "progress": 19.8,
      "where": "A100 gpu009",
      "since": "21:03 UTC"
     }
@@ -232,7 +232,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 2.9,
+     "progress": 3.5,
      "where": "A100 gpu002",
      "since": "21:22 UTC"
     }
@@ -266,7 +266,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 0.9,
+     "progress": 1.5,
      "where": "A100 gpu002",
      "since": "21:24 UTC"
     }
@@ -424,7 +424,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 44.0,
+     "progress": 44.3,
      "where": "A100 interactive",
      "since": "20:31 UTC"
     }
@@ -458,7 +458,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 16.9,
+     "progress": 17.3,
      "where": "A100 gpu010",
      "since": "21:06 UTC"
     }
