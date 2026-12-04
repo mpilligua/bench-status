@@ -85,6 +85,12 @@ def main():
     ap.add_argument("--masks", required=True, help="waymo_<scene>_bg_shadowDDRN.npz")
     ap.add_argument("--renders", help="directory of rendered frames (preferred)")
     ap.add_argument("--gt", help="directory of ground-truth frames; required with --renders")
+    ap.add_argument("--cameras", help="cameras.npz, to map renders numbered per split "
+                                      "(AD-GS render.py) onto real frame numbers via is_val_list")
+    ap.add_argument("--split", choices=("test", "train"),
+                    help="which split --renders holds; required with --cameras")
+    ap.add_argument("--frame-numbers-are-real", action="store_true",
+                    help="override the per-split numbering guard")
     ap.add_argument("--video", help="mosaic video, as a fallback")
     ap.add_argument("--panel", type=int, default=1, help="panel index in the mosaic")
     ap.add_argument("--panels", type=int, default=3, help="panels in the mosaic")
@@ -122,10 +128,33 @@ def main():
     if a.renders:
         gts = {frame_index(p): os.path.join(a.gt, p) for p in sorted(os.listdir(a.gt))
                if p.lower().endswith((".jpg", ".png"))}
-        for p in sorted(os.listdir(a.renders)):
-            if not p.lower().endswith((".jpg", ".png")):
-                continue
-            f = frame_index(p)
+        rend = [p for p in sorted(os.listdir(a.renders))
+                if p.lower().endswith((".jpg", ".png"))]
+
+        # AD-GS render.py numbers its output 00000.png.. within each split, so the
+        # name is a position in the split and not a frame. Taking it for a frame
+        # silently scores every render against the wrong mask.
+        if a.cameras:
+            if not a.split:
+                sys.exit("--cameras needs --split")
+            isval = np.asarray(np.load(a.cameras)["is_val_list"]).astype(bool)
+            want = [f for f in range(len(isval)) if (isval[f] if a.split == "test" else not isval[f])]
+            if len(want) != len(rend):
+                sys.exit(f"{len(rend)} renders but {len(want)} {a.split} frames in {a.cameras}; "
+                         "wrong split or an incomplete render directory")
+            order = want
+        else:
+            idx = [frame_index(p) for p in rend]
+            looks_per_split = (sorted(i for i in idx if i is not None) == list(range(len(rend)))
+                               and len(rend) < len(masks))
+            if looks_per_split and not a.frame_numbers_are_real:
+                sys.exit(f"{len(rend)} renders numbered 0..{len(rend)-1} against {len(masks)} frames: "
+                         "these look numbered per split, not by frame. Pass --cameras cameras.npz "
+                         "--split test|train to map them, or --frame-numbers-are-real if the names "
+                         "really are frame numbers.")
+            order = idx
+
+        for p, f in zip(rend, order):
             if f is None or f not in gts:
                 continue
             pred = load_rgb(os.path.join(a.renders, p))
