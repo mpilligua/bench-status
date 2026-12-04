@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 21:23 UTC",
+ "updated": "2026-12-04 21:26 UTC",
  "methods": [
   {
    "key": "adgs",
@@ -106,7 +106,10 @@
      "route": "video"
     },
     "adgs_fix": {
-     "status": "queued"
+     "status": "running",
+     "progress": 0.0,
+     "where": "A100 gpu010",
+     "since": "21:26 UTC"
     }
    },
    "video": "bgcmp/b_wy6324.mp4",
@@ -133,7 +136,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 16.7,
+     "progress": 19.4,
      "where": "A100 gpu009",
      "since": "21:03 UTC"
     }
@@ -192,10 +195,12 @@
      "route": "video"
     },
     "adgs_fix": {
-     "status": "running",
-     "progress": 100.0,
-     "where": "A100 gpu029",
-     "since": "19:39 UTC"
+     "status": "done",
+     "route": "renders",
+     "m": {
+      "psnr": 24.618,
+      "train_psnr": 35.223
+     }
     }
    },
    "video": "bgdyn/b_tsbd14_idsplat.mp4",
@@ -227,7 +232,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 0.0,
+     "progress": 2.9,
      "where": "A100 gpu002",
      "since": "21:22 UTC"
     }
@@ -260,7 +265,10 @@
      "route": "video"
     },
     "adgs_fix": {
-     "status": "queued"
+     "status": "running",
+     "progress": 0.9,
+     "where": "A100 gpu002",
+     "since": "21:24 UTC"
     }
    },
    "video": "bgcmp/b_tsea5f.mp4",
@@ -379,10 +387,12 @@
      "route": "video"
     },
     "adgs_fix": {
-     "status": "running",
-     "progress": 100.0,
-     "where": "A100 gpu021",
-     "since": "20:20 UTC"
+     "status": "done",
+     "route": "renders",
+     "m": {
+      "psnr": 26.487,
+      "train_psnr": 37.337
+     }
     }
    },
    "video": "bgdyn/b_ki0020_idsplat.mp4",
@@ -414,7 +424,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 41.6,
+     "progress": 44.0,
      "where": "A100 interactive",
      "since": "20:31 UTC"
     }
@@ -448,7 +458,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 14.2,
+     "progress": 16.9,
      "where": "A100 gpu010",
      "since": "21:06 UTC"
     }
