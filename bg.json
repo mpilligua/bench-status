@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 19:20 UTC",
+ "updated": "2026-12-04 19:25 UTC",
  "methods": [
   {
    "key": "adgs",
@@ -68,7 +68,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 22.4,
+     "progress": 27.4,
      "where": "A100 gpu007",
      "since": "18:54 UTC"
     }
@@ -149,7 +149,10 @@
      }
     },
     "adgs_fix": {
-     "status": "queued"
+     "status": "running",
+     "progress": 1.4,
+     "where": "A100 gpu029",
+     "since": "19:23 UTC"
     }
    },
    "video": "bgdyn/b_tsf644_idsplat.mp4",
@@ -258,7 +261,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 19.2,
+     "progress": 24.9,
      "where": "A100 interactive",
      "since": "19:04 UTC"
     }
@@ -286,7 +289,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 26.0,
+     "progress": 31.8,
      "where": "A100 gpu010",
      "since": "18:56 UTC"
     }
