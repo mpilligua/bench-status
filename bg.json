@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 23:12 UTC",
+ "updated": "2026-12-04 23:13 UTC",
  "methods": [
   {
    "key": "adgs",
@@ -45,7 +45,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 93.3,
+     "progress": 94.3,
      "where": "A100 gpu018",
      "since": "21:27 UTC"
     }
@@ -110,7 +110,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 51.7,
+     "progress": 19.9,
      "where": "A100 gpu011",
      "since": "22:48 UTC"
     }
@@ -273,7 +273,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 97.5,
+     "progress": 98.4,
      "where": "A100 gpu002",
      "since": "21:24 UTC"
     }
@@ -467,7 +467,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 98.6,
+     "progress": 99.4,
      "where": "A100 gpu010",
      "since": "21:06 UTC"
     }
