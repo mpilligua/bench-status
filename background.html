@@ -27,6 +27,7 @@
       <div class="seg" id="metric"></div>
     </div>
     <div class="tablewrap"><table id="tbl"></table></div>
+    <p class="note">AD-GS is being rerun on all 14 scenes (EPFL RCP, A100) with three preprocessing bugs fixed: the LiDAR init cloud was split into vehicles / background with the image size taken as 2&times;cx &times; 2&times;cy (vehicle mask read shifted, up to ~90 px on TruckScenes); colmap got the same wrong image size; and the colmap vehicle/sky masks were never applied (wrong file names). The "AD-GS" column used the old preprocessing. IDSplat is not affected.</p>
   </section>
 </main>
 <footer class="pagefoot">

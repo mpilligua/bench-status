@@ -1,10 +1,16 @@
 {
- "updated": "2026-11-27 07:27 UTC",
+ "updated": "2026-12-04 19:20 UTC",
  "methods": [
   {
    "key": "adgs",
-   "name": "AD-GS",
+   "name": "AD-GS (old preprocessing)",
    "iters": "60k, background only"
+  },
+  {
+   "key": "adgs_fix",
+   "name": "AD-GS (fixed preprocessing)",
+   "iters": "60k, background only, rerun on RCP",
+   "show_status": true
   },
   {
    "key": "idsplat",
@@ -34,6 +40,9 @@
       "psnr": 27.745,
       "train_psnr": 33.485
      }
+    },
+    "adgs_fix": {
+     "status": "queued"
     }
    },
    "video": "bgcmp/b_wy1738.mp4",
@@ -56,6 +65,12 @@
       "psnr": 31.403,
       "train_psnr": 33.314
      }
+    },
+    "adgs_fix": {
+     "status": "running",
+     "progress": 22.4,
+     "where": "A100 gpu007",
+     "since": "18:54 UTC"
     }
    },
    "video": "bgdyn/b_wy1331_idsplat.mp4",
@@ -82,6 +97,9 @@
       "psnr": 27.675,
       "train_psnr": 30.399
      }
+    },
+    "adgs_fix": {
+     "status": "queued"
     }
    },
    "video": "bgcmp/b_wy6324.mp4",
@@ -104,6 +122,9 @@
       "psnr": 28.872,
       "train_psnr": 33.476
      }
+    },
+    "adgs_fix": {
+     "status": "queued"
     }
    },
    "video": "bgdyn/b_wy1357_idsplat.mp4",
@@ -126,6 +147,9 @@
       "psnr": 25.8,
       "train_psnr": 31.448
      }
+    },
+    "adgs_fix": {
+     "status": "queued"
     }
    },
    "video": "bgdyn/b_tsf644_idsplat.mp4",
@@ -148,6 +172,9 @@
       "psnr": 26.372,
       "train_psnr": 29.835
      }
+    },
+    "adgs_fix": {
+     "status": "queued"
     }
    },
    "video": "bgdyn/b_tsbd14_idsplat.mp4",
@@ -174,6 +201,9 @@
       "psnr": 27.575,
       "train_psnr": 29.908
      }
+    },
+    "adgs_fix": {
+     "status": "queued"
     }
    },
    "video": "bgcmp/b_ts3f54.mp4",
@@ -200,6 +230,9 @@
       "psnr": 21.19,
       "train_psnr": 29.67
      }
+    },
+    "adgs_fix": {
+     "status": "queued"
     }
    },
    "video": "bgcmp/b_tsea5f.mp4",
@@ -222,6 +255,12 @@
       "psnr": 28.232,
       "train_psnr": 30.642
      }
+    },
+    "adgs_fix": {
+     "status": "running",
+     "progress": 19.2,
+     "where": "A100 interactive",
+     "since": "19:04 UTC"
     }
    },
    "video": "bgdyn/b_nu0286_idsplat.mp4",
@@ -244,6 +283,12 @@
       "psnr": 28.762,
       "train_psnr": 31.563
      }
+    },
+    "adgs_fix": {
+     "status": "running",
+     "progress": 26.0,
+     "where": "A100 gpu010",
+     "since": "18:56 UTC"
     }
    },
    "video": "bgdyn/b_nu0792_idsplat.mp4",
@@ -266,6 +311,12 @@
       "psnr": 24.766,
       "train_psnr": 28.43
      }
+    },
+    "adgs_fix": {
+     "status": "running",
+     "progress": 26.6,
+     "where": "A100 gpu014",
+     "since": "19:19 UTC"
     }
    },
    "video": "bgdyn/b_ki0004_idsplat.mp4",
@@ -288,6 +339,9 @@
       "psnr": 23.953,
       "train_psnr": 25.431
      }
+    },
+    "adgs_fix": {
+     "status": "queued"
     }
    },
    "video": "bgdyn/b_ki0020_idsplat.mp4",
@@ -314,6 +368,9 @@
       "psnr": 25.969,
       "train_psnr": 28.414
      }
+    },
+    "adgs_fix": {
+     "status": "queued"
     }
    },
    "video": "bgcmp/b_pa123.mp4",
@@ -340,6 +397,9 @@
       "psnr": 24.414,
       "train_psnr": 28.844
      }
+    },
+    "adgs_fix": {
+     "status": "queued"
     }
    },
    "video": "bgcmp/b_pa102.mp4",
