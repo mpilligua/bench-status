@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 01:11 UTC",
+ "updated": "2026-12-05 01:18 UTC",
  "methods": [
   {
    "key": "adgs",
@@ -45,9 +45,8 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 99.6,
-     "where": "A100 gpu018",
-     "since": "23:19 UTC"
+     "progress": 100.0,
+     "where": "finished, scoring pending"
     }
    },
    "video": "bgcmp/b_wy1738.mp4",
@@ -109,7 +108,12 @@
      "route": "video"
     },
     "adgs_fix": {
-     "status": "queued"
+     "status": "done",
+     "route": "renders",
+     "m": {
+      "psnr": 28.749,
+      "train_psnr": 34.996
+     }
     }
    },
    "video": "bgcmp/b_wy6324.mp4",
@@ -466,7 +470,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 87.8,
+     "progress": 92.5,
      "where": "A100 gpu010",
      "since": "23:15 UTC"
     }
