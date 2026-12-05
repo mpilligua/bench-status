@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 16:17 UTC",
+ "updated": "2026-12-05 16:58 UTC",
  "methods": [
   {
    "key": "adgs_fix",
@@ -1681,10 +1681,75 @@
      }
     },
     "adgs_fix": {
-     "status": "running",
-     "progress": 72.6,
-     "where": "A100 preemptible",
-     "since": "14:29 UTC"
+     "status": "done",
+     "route": "renders",
+     "m": {
+      "psnr": 19.42995761888152,
+      "ssim": 0.602454404036204,
+      "lpips": 0.29144978274901706,
+      "views": 12,
+      "car_psnr": 14.73179804372565,
+      "car_ssim": 0.42272457977135974,
+      "car_lpips": 0.11615146230906248,
+      "car_views": 12,
+      "train_psnr": 32.45607924611219,
+      "train_views": 38,
+      "per_frame": [
+       {
+        "f": 4,
+        "psnr": 21.139
+       },
+       {
+        "f": 8,
+        "psnr": 20.87
+       },
+       {
+        "f": 12,
+        "psnr": 19.195
+       },
+       {
+        "f": 16,
+        "psnr": 17.968
+       },
+       {
+        "f": 20,
+        "psnr": 17.883
+       },
+       {
+        "f": 24,
+        "psnr": 19.438
+       },
+       {
+        "f": 28,
+        "psnr": 21.823
+       },
+       {
+        "f": 32,
+        "psnr": 17.558
+       },
+       {
+        "f": 36,
+        "psnr": 19.775
+       },
+       {
+        "f": 40,
+        "psnr": 19.325
+       },
+       {
+        "f": 44,
+        "psnr": 18.086
+       },
+       {
+        "f": 48,
+        "psnr": 20.098
+       }
+      ],
+      "v_held_bg": 19.521,
+      "v_held_dyn": 15.27,
+      "v_train_bg": 32.451,
+      "v_train_dyn": 28.776,
+      "route": "renders"
+     }
     }
    },
    "video": "media/b_tsea5f.mp4",
