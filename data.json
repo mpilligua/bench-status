@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 08:48 UTC",
+ "updated": "2026-12-05 09:57 UTC",
  "methods": [
   {
    "key": "adgs_fix",
@@ -162,7 +162,10 @@
      }
     },
     "adgs_fix": {
-     "status": "queued"
+     "status": "running",
+     "progress": 0.0,
+     "where": "H200 preemptible (computing flow)",
+     "since": "09:56 UTC"
     }
    },
    "video": "media/b_wy1738.mp4",
@@ -1371,7 +1374,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 17.8,
+     "progress": 70.5,
      "where": "A100",
      "since": "08:27 UTC"
     }
@@ -1538,10 +1541,83 @@
      }
     },
     "adgs_fix": {
-     "status": "running",
-     "progress": 45.5,
-     "where": "A100",
-     "since": "07:53 UTC"
+     "status": "done",
+     "route": "renders",
+     "m": {
+      "psnr": 28.12359832961445,
+      "ssim": 0.8430096975394658,
+      "lpips": 0.2255717941692897,
+      "views": 14,
+      "car_psnr": 22.90814054259357,
+      "car_ssim": 0.7048861895288739,
+      "car_lpips": 0.03224411407219512,
+      "car_views": 14,
+      "train_psnr": 34.56190606895167,
+      "train_views": 44,
+      "per_frame": [
+       {
+        "f": 4,
+        "psnr": 29.954
+       },
+       {
+        "f": 8,
+        "psnr": 29.74
+       },
+       {
+        "f": 12,
+        "psnr": 29.17
+       },
+       {
+        "f": 16,
+        "psnr": 29.528
+       },
+       {
+        "f": 20,
+        "psnr": 29.351
+       },
+       {
+        "f": 24,
+        "psnr": 29.436
+       },
+       {
+        "f": 28,
+        "psnr": 27.99
+       },
+       {
+        "f": 32,
+        "psnr": 28.55
+       },
+       {
+        "f": 36,
+        "psnr": 26.699
+       },
+       {
+        "f": 40,
+        "psnr": 28.268
+       },
+       {
+        "f": 44,
+        "psnr": 26.476
+       },
+       {
+        "f": 48,
+        "psnr": 24.789
+       },
+       {
+        "f": 52,
+        "psnr": 27.46
+       },
+       {
+        "f": 56,
+        "psnr": 26.321
+       }
+      ],
+      "v_held_bg": 27.947,
+      "v_held_dyn": 23.739,
+      "v_train_bg": 34.075,
+      "v_train_dyn": 34.394,
+      "route": "renders"
+     }
     }
    },
    "video": "media/b_nu0792.mp4",
@@ -2045,7 +2121,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 21.2,
+     "progress": 61.4,
      "where": "A100",
      "since": "08:16 UTC"
     }
@@ -2253,7 +2329,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 24.8,
+     "progress": 64.8,
      "where": "A100 interactive",
      "since": "08:09 UTC"
     }
