@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 09:57 UTC",
+ "updated": "2026-12-05 10:37 UTC",
  "methods": [
   {
    "key": "adgs_fix",
@@ -163,9 +163,9 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 0.0,
-     "where": "H200 preemptible (computing flow)",
-     "since": "09:56 UTC"
+     "progress": 35.0,
+     "where": "H200 preemptible",
+     "since": "10:01 UTC"
     }
    },
    "video": "media/b_wy1738.mp4",
@@ -314,7 +314,10 @@
      }
     },
     "adgs_fix": {
-     "status": "queued"
+     "status": "running",
+     "progress": 0.0,
+     "where": "H200 preemptible (computing flow)",
+     "since": "10:36 UTC"
     }
    },
    "video": "media/b_wy1331.mp4",
@@ -1373,10 +1376,83 @@
      }
     },
     "adgs_fix": {
-     "status": "running",
-     "progress": 70.5,
-     "where": "A100",
-     "since": "08:27 UTC"
+     "status": "done",
+     "route": "renders",
+     "m": {
+      "psnr": 27.86610163503607,
+      "ssim": 0.8646864805902753,
+      "lpips": 0.20090468866484507,
+      "views": 14,
+      "car_psnr": 24.019096335600437,
+      "car_ssim": 0.7452047935553959,
+      "car_lpips": 0.09443598932453565,
+      "car_views": 14,
+      "train_psnr": 36.56732552237901,
+      "train_views": 43,
+      "per_frame": [
+       {
+        "f": 4,
+        "psnr": 28.171
+       },
+       {
+        "f": 8,
+        "psnr": 29.213
+       },
+       {
+        "f": 12,
+        "psnr": 28.116
+       },
+       {
+        "f": 16,
+        "psnr": 27.79
+       },
+       {
+        "f": 20,
+        "psnr": 26.564
+       },
+       {
+        "f": 24,
+        "psnr": 24.87
+       },
+       {
+        "f": 28,
+        "psnr": 31.845
+       },
+       {
+        "f": 32,
+        "psnr": 30.057
+       },
+       {
+        "f": 36,
+        "psnr": 28.716
+       },
+       {
+        "f": 40,
+        "psnr": 27.761
+       },
+       {
+        "f": 44,
+        "psnr": 26.628
+       },
+       {
+        "f": 48,
+        "psnr": 26.061
+       },
+       {
+        "f": 52,
+        "psnr": 28.03
+       },
+       {
+        "f": 56,
+        "psnr": 26.303
+       }
+      ],
+      "v_held_bg": 31.063,
+      "v_held_dyn": 24.022,
+      "v_train_bg": 36.91,
+      "v_train_dyn": 35.338,
+      "route": "renders"
+     }
     }
    },
    "video": "media/b_nu0286.mp4",
@@ -2121,7 +2197,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 61.4,
+     "progress": 87.2,
      "where": "A100",
      "since": "08:16 UTC"
     }
@@ -2329,7 +2405,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 64.8,
+     "progress": 90.7,
      "where": "A100 interactive",
      "since": "08:09 UTC"
     }
