@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 08:10 UTC",
+ "updated": "2026-12-05 08:48 UTC",
  "methods": [
   {
    "key": "adgs_fix",
@@ -1371,9 +1371,9 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 0.0,
-     "where": "A100 (computing flow)",
-     "since": "07:51 UTC"
+     "progress": 17.8,
+     "where": "A100",
+     "since": "08:27 UTC"
     }
    },
    "video": "media/b_nu0286.mp4",
@@ -1539,7 +1539,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 13.9,
+     "progress": 45.5,
      "where": "A100",
      "since": "07:53 UTC"
     }
@@ -2045,9 +2045,9 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 0.0,
-     "where": "A100 (computing flow)",
-     "since": "07:51 UTC"
+     "progress": 21.2,
+     "where": "A100",
+     "since": "08:16 UTC"
     }
    },
    "video": "media/b_pa123.mp4",
@@ -2253,7 +2253,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 0.1,
+     "progress": 24.8,
      "where": "A100 interactive",
      "since": "08:09 UTC"
     }
