@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 10:37 UTC",
+ "updated": "2026-12-05 10:57 UTC",
  "methods": [
   {
    "key": "adgs_fix",
@@ -163,7 +163,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 35.0,
+     "progress": 56.0,
      "where": "H200 preemptible",
      "since": "10:01 UTC"
     }
@@ -315,9 +315,9 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 0.0,
-     "where": "H200 preemptible (computing flow)",
-     "since": "10:36 UTC"
+     "progress": 16.6,
+     "where": "H200 preemptible",
+     "since": "10:41 UTC"
     }
    },
    "video": "media/b_wy1331.mp4",
@@ -466,7 +466,10 @@
      }
     },
     "adgs_fix": {
-     "status": "queued"
+     "status": "running",
+     "progress": 0.0,
+     "where": "H200 preemptible (computing flow)",
+     "since": "10:56 UTC"
     }
    },
    "video": "media/b_wy6324.mp4",
@@ -2197,7 +2200,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 87.2,
+     "progress": 100.0,
      "where": "A100",
      "since": "08:16 UTC"
     }
@@ -2404,10 +2407,103 @@
      }
     },
     "adgs_fix": {
-     "status": "running",
-     "progress": 90.7,
-     "where": "A100 interactive",
-     "since": "08:09 UTC"
+     "status": "done",
+     "route": "renders",
+     "m": {
+      "psnr": 23.277541627361998,
+      "ssim": 0.7085069825774745,
+      "lpips": 0.23508678219820323,
+      "views": 19,
+      "car_psnr": 19.036263032431023,
+      "car_ssim": 0.6200807329855467,
+      "car_lpips": 0.07008107212421141,
+      "car_views": 19,
+      "train_psnr": 29.22953886106967,
+      "train_views": 61,
+      "per_frame": [
+       {
+        "f": 4,
+        "psnr": 21.094
+       },
+       {
+        "f": 8,
+        "psnr": 23.811
+       },
+       {
+        "f": 12,
+        "psnr": 25.351
+       },
+       {
+        "f": 16,
+        "psnr": 22.377
+       },
+       {
+        "f": 20,
+        "psnr": 22.386
+       },
+       {
+        "f": 24,
+        "psnr": 23.495
+       },
+       {
+        "f": 28,
+        "psnr": 24.272
+       },
+       {
+        "f": 32,
+        "psnr": 22.984
+       },
+       {
+        "f": 36,
+        "psnr": 23.332
+       },
+       {
+        "f": 40,
+        "psnr": 21.59
+       },
+       {
+        "f": 44,
+        "psnr": 21.764
+       },
+       {
+        "f": 48,
+        "psnr": 22.302
+       },
+       {
+        "f": 52,
+        "psnr": 22.221
+       },
+       {
+        "f": 56,
+        "psnr": 20.782
+       },
+       {
+        "f": 60,
+        "psnr": 22.962
+       },
+       {
+        "f": 64,
+        "psnr": 23.799
+       },
+       {
+        "f": 68,
+        "psnr": 26.129
+       },
+       {
+        "f": 72,
+        "psnr": 25.348
+       },
+       {
+        "f": 76,
+        "psnr": 26.275
+       }
+      ],
+      "v_held_bg": 23.571,
+      "v_held_dyn": 19.425,
+      "v_train_bg": 29.226,
+      "v_train_dyn": 26.7,
+      "route": "renders"
+     }
     }
    },
    "video": "media/b_pa102.mp4",
