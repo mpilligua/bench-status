@@ -1,0 +1,687 @@
+{
+ "updated": "2026-12-05 17:50 UTC",
+ "methods": [
+  {
+   "key": "idsplat_bg",
+   "name": "IDSplat \u00b7 bg only",
+   "iters": "30k, trained on the background only",
+   "show_status": true
+  },
+  {
+   "key": "adgs_bg",
+   "name": "AD-GS \u00b7 bg only",
+   "iters": "60k, trained on the background only",
+   "show_status": false
+  },
+  {
+   "key": "idsplat_full",
+   "name": "IDSplat \u00b7 full",
+   "iters": "30k, trained on the full scene",
+   "show_status": true
+  },
+  {
+   "key": "adgs_full",
+   "name": "AD-GS \u00b7 full",
+   "iters": "60k, trained on the full scene",
+   "show_status": false
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b_wy1738",
+   "dataset": "Waymo",
+   "speed": "fast",
+   "short": "1738",
+   "frames": 50,
+   "held": 12,
+   "video": "bgcmp/b_wy1738.mp4",
+   "thumb": "media/b_wy1738_thumb.jpg",
+   "cells": {
+    "idsplat_bg": {
+     "status": "todo",
+     "where": "needs ffmpeg to read the web videos (no IDSplat renders left)"
+    },
+    "adgs_bg": {
+     "status": "done",
+     "ms": {
+      "native": {
+       "psnr": 28.423,
+       "train_psnr": 36.646
+      },
+      "video": {
+       "psnr": 29.278,
+       "train_psnr": 38.416
+      }
+     }
+    },
+    "idsplat_full": {
+     "status": "todo",
+     "where": "needs ffmpeg to read the web videos (no IDSplat renders left)"
+    },
+    "adgs_full": {
+     "status": "done",
+     "ms": {
+      "native": {
+       "psnr": 30.484,
+       "train_psnr": 37.973
+      },
+      "video": {
+       "psnr": 31.938,
+       "train_psnr": 40.188
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "b_wy1331",
+   "dataset": "Waymo",
+   "speed": "fast",
+   "short": "1331",
+   "frames": 50,
+   "held": 12,
+   "video": "bgdyn/b_wy1331_idsplat.mp4",
+   "thumb": "media/b_wy1331_thumb.jpg",
+   "cells": {
+    "idsplat_bg": {
+     "status": "todo",
+     "where": "needs ffmpeg to read the web videos (no IDSplat renders left)"
+    },
+    "adgs_bg": {
+     "status": "done",
+     "ms": {
+      "native": {
+       "psnr": 32.946,
+       "train_psnr": 38.645
+      },
+      "video": {
+       "psnr": 34.091,
+       "train_psnr": 40.435
+      }
+     }
+    },
+    "idsplat_full": {
+     "status": "todo",
+     "where": "needs ffmpeg to read the web videos (no IDSplat renders left)"
+    },
+    "adgs_full": {
+     "status": "done",
+     "ms": {
+      "native": {
+       "psnr": 30.927,
+       "train_psnr": 39.344
+      },
+      "video": {
+       "psnr": 31.696,
+       "train_psnr": 41.384
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "b_wy6324",
+   "dataset": "Waymo",
+   "speed": "slow",
+   "short": "6324",
+   "frames": 50,
+   "held": 12,
+   "video": "bgcmp/b_wy6324.mp4",
+   "thumb": "media/b_wy6324_thumb.jpg",
+   "cells": {
+    "idsplat_bg": {
+     "status": "todo",
+     "where": "needs ffmpeg to read the web videos (no IDSplat renders left)"
+    },
+    "adgs_bg": {
+     "status": "done",
+     "ms": {
+      "native": {
+       "psnr": 28.749,
+       "train_psnr": 34.996
+      },
+      "video": {
+       "psnr": 31.009,
+       "train_psnr": 37.885
+      }
+     }
+    },
+    "idsplat_full": {
+     "status": "todo",
+     "where": "needs ffmpeg to read the web videos (no IDSplat renders left)"
+    },
+    "adgs_full": {
+     "status": "done",
+     "ms": {
+      "native": {
+       "psnr": 28.749,
+       "train_psnr": 34.679
+      },
+      "video": {
+       "psnr": 30.988,
+       "train_psnr": 37.324
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "b_wy1357",
+   "dataset": "Waymo",
+   "speed": "slow",
+   "short": "1357",
+   "frames": 50,
+   "held": 12,
+   "video": "bgdyn/b_wy1357_idsplat.mp4",
+   "thumb": "media/b_wy1357_thumb.jpg",
+   "cells": {
+    "idsplat_bg": {
+     "status": "todo",
+     "where": "needs ffmpeg to read the web videos (no IDSplat renders left)"
+    },
+    "adgs_bg": {
+     "status": "done",
+     "ms": {
+      "native": {
+       "psnr": 29.133,
+       "train_psnr": 36.436
+      },
+      "video": {
+       "psnr": 30.66,
+       "train_psnr": 38.868
+      }
+     }
+    },
+    "idsplat_full": {
+     "status": "todo",
+     "where": "needs ffmpeg to read the web videos (no IDSplat renders left)"
+    },
+    "adgs_full": {
+     "status": "done",
+     "ms": {
+      "native": {
+       "psnr": 29.114,
+       "train_psnr": 36.313
+      },
+      "video": {
+       "psnr": 30.622,
+       "train_psnr": 38.682
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "b_tsf644",
+   "dataset": "TruckScenes",
+   "speed": "fast",
+   "short": "f644",
+   "frames": 50,
+   "held": 12,
+   "video": "bgdyn/b_tsf644_idsplat.mp4",
+   "thumb": "media/b_tsf644_thumb.jpg",
+   "cells": {
+    "idsplat_bg": {
+     "status": "todo",
+     "where": "needs ffmpeg to read the web videos (no IDSplat renders left)"
+    },
+    "adgs_bg": {
+     "status": "done",
+     "ms": {
+      "native": {
+       "psnr": 28.532,
+       "train_psnr": 36.366
+      },
+      "video": {
+       "psnr": 29.269,
+       "train_psnr": 36.938
+      }
+     }
+    },
+    "idsplat_full": {
+     "status": "todo",
+     "where": "needs ffmpeg to read the web videos (no IDSplat renders left)"
+    },
+    "adgs_full": {
+     "status": "done",
+     "ms": {
+      "native": {
+       "psnr": 26.625,
+       "train_psnr": 39.11
+      },
+      "video": {
+       "psnr": 27.084,
+       "train_psnr": 40.199
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "b_tsbd14",
+   "dataset": "TruckScenes",
+   "speed": "fast",
+   "short": "bd14",
+   "frames": 50,
+   "held": 12,
+   "video": "bgdyn/b_tsbd14_idsplat.mp4",
+   "thumb": "media/b_tsbd14_thumb.jpg",
+   "cells": {
+    "idsplat_bg": {
+     "status": "todo",
+     "where": "needs ffmpeg to read the web videos (no IDSplat renders left)"
+    },
+    "adgs_bg": {
+     "status": "done",
+     "ms": {
+      "native": {
+       "psnr": 24.618,
+       "train_psnr": 35.223
+      },
+      "video": {
+       "psnr": 25.987,
+       "train_psnr": 36.62
+      }
+     }
+    },
+    "idsplat_full": {
+     "status": "todo",
+     "where": "needs ffmpeg to read the web videos (no IDSplat renders left)"
+    },
+    "adgs_full": {
+     "status": "done",
+     "ms": {
+      "native": {
+       "psnr": 24.517,
+       "train_psnr": 35.437
+      },
+      "video": {
+       "psnr": 25.836,
+       "train_psnr": 36.911
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "b_ts3f54",
+   "dataset": "TruckScenes",
+   "speed": "slow",
+   "short": "3f54",
+   "frames": 50,
+   "held": 12,
+   "video": "bgcmp/b_ts3f54.mp4",
+   "thumb": "media/b_ts3f54_thumb.jpg",
+   "cells": {
+    "idsplat_bg": {
+     "status": "todo",
+     "where": "needs ffmpeg to read the web videos (no IDSplat renders left)"
+    },
+    "adgs_bg": {
+     "status": "done",
+     "ms": {
+      "native": {
+       "psnr": 29.875,
+       "train_psnr": 37.702
+      },
+      "video": {
+       "psnr": 31.445,
+       "train_psnr": 39.758
+      }
+     }
+    },
+    "idsplat_full": {
+     "status": "todo",
+     "where": "needs ffmpeg to read the web videos (no IDSplat renders left)"
+    },
+    "adgs_full": {
+     "status": "done",
+     "ms": {
+      "native": {
+       "psnr": 27.351,
+       "train_psnr": 37.788
+      },
+      "video": {
+       "psnr": 28.292,
+       "train_psnr": 39.895
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "b_tsea5f",
+   "dataset": "TruckScenes",
+   "speed": "slow",
+   "short": "ea5f",
+   "frames": 50,
+   "held": 12,
+   "video": "bgcmp/b_tsea5f.mp4",
+   "thumb": "media/b_tsea5f_thumb.jpg",
+   "cells": {
+    "idsplat_bg": {
+     "status": "todo",
+     "where": "needs ffmpeg to read the web videos (no IDSplat renders left)"
+    },
+    "adgs_bg": {
+     "status": "done",
+     "ms": {
+      "native": {
+       "psnr": 19.518,
+       "train_psnr": 32.393
+      },
+      "video": {
+       "psnr": 21.12,
+       "train_psnr": 34.85
+      }
+     }
+    },
+    "idsplat_full": {
+     "status": "todo",
+     "where": "needs ffmpeg to read the web videos (no IDSplat renders left)"
+    },
+    "adgs_full": {
+     "status": "done",
+     "ms": {
+      "native": {
+       "psnr": 19.521,
+       "train_psnr": 32.451
+      },
+      "video": {
+       "psnr": 21.113,
+       "train_psnr": 35.071
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "b_nu0286",
+   "dataset": "nuScenes",
+   "speed": "slow",
+   "short": "0286",
+   "frames": 57,
+   "held": 14,
+   "video": "bgdyn/b_nu0286_idsplat.mp4",
+   "thumb": "media/b_nu0286_thumb.jpg",
+   "cells": {
+    "idsplat_bg": {
+     "status": "todo",
+     "where": "needs ffmpeg to read the web videos (no IDSplat renders left)"
+    },
+    "adgs_bg": {
+     "status": "done",
+     "ms": {
+      "native": {
+       "psnr": 31.226,
+       "train_psnr": 37.086
+      },
+      "video": {
+       "psnr": 32.201,
+       "train_psnr": 38.271
+      }
+     }
+    },
+    "idsplat_full": {
+     "status": "todo",
+     "where": "needs ffmpeg to read the web videos (no IDSplat renders left)"
+    },
+    "adgs_full": {
+     "status": "done",
+     "ms": {
+      "native": {
+       "psnr": 31.063,
+       "train_psnr": 36.91
+      },
+      "video": {
+       "psnr": 31.931,
+       "train_psnr": 38.242
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "b_nu0792",
+   "dataset": "nuScenes",
+   "speed": "slow",
+   "short": "0792",
+   "frames": 58,
+   "held": 14,
+   "video": "bgdyn/b_nu0792_idsplat.mp4",
+   "thumb": "media/b_nu0792_thumb.jpg",
+   "cells": {
+    "idsplat_bg": {
+     "status": "todo",
+     "where": "needs ffmpeg to read the web videos (no IDSplat renders left)"
+    },
+    "adgs_bg": {
+     "status": "done",
+     "ms": {
+      "native": {
+       "psnr": 27.954,
+       "train_psnr": 33.702
+      },
+      "video": {
+       "psnr": 28.869,
+       "train_psnr": 35.683
+      }
+     }
+    },
+    "idsplat_full": {
+     "status": "todo",
+     "where": "needs ffmpeg to read the web videos (no IDSplat renders left)"
+    },
+    "adgs_full": {
+     "status": "done",
+     "ms": {
+      "native": {
+       "psnr": 27.947,
+       "train_psnr": 34.075
+      },
+      "video": {
+       "psnr": 28.862,
+       "train_psnr": 35.781
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "b_ki0004",
+   "dataset": "KITTI",
+   "speed": "slow",
+   "short": "0004",
+   "frames": 50,
+   "held": 12,
+   "video": "bgdyn/b_ki0004_idsplat.mp4",
+   "thumb": "media/b_ki0004_thumb.jpg",
+   "cells": {
+    "idsplat_bg": {
+     "status": "todo",
+     "where": "needs ffmpeg to read the web videos (no IDSplat renders left)"
+    },
+    "adgs_bg": {
+     "status": "done",
+     "ms": {
+      "native": {
+       "psnr": 23.566,
+       "train_psnr": 33.92
+      },
+      "video": {
+       "psnr": 24.933,
+       "train_psnr": 36.078
+      }
+     }
+    },
+    "idsplat_full": {
+     "status": "todo",
+     "where": "needs ffmpeg to read the web videos (no IDSplat renders left)"
+    },
+    "adgs_full": {
+     "status": "done",
+     "ms": {
+      "native": {
+       "psnr": 23.41,
+       "train_psnr": 33.716
+      },
+      "video": {
+       "psnr": 24.706,
+       "train_psnr": 35.918
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "b_ki0020",
+   "dataset": "KITTI",
+   "speed": "slow",
+   "short": "0020",
+   "frames": 50,
+   "held": 12,
+   "video": "bgdyn/b_ki0020_idsplat.mp4",
+   "thumb": "media/b_ki0020_thumb.jpg",
+   "cells": {
+    "idsplat_bg": {
+     "status": "todo",
+     "where": "needs ffmpeg to read the web videos (no IDSplat renders left)"
+    },
+    "adgs_bg": {
+     "status": "done",
+     "ms": {
+      "native": {
+       "psnr": 26.487,
+       "train_psnr": 37.337
+      },
+      "video": {
+       "psnr": 27.404,
+       "train_psnr": 39.006
+      }
+     }
+    },
+    "idsplat_full": {
+     "status": "todo",
+     "where": "needs ffmpeg to read the web videos (no IDSplat renders left)"
+    },
+    "adgs_full": {
+     "status": "done",
+     "ms": {
+      "native": {
+       "psnr": 26.799,
+       "train_psnr": 37.675
+      },
+      "video": {
+       "psnr": 27.741,
+       "train_psnr": 39.622
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "b_pa123",
+   "dataset": "PandaSet",
+   "speed": "slow",
+   "short": "123",
+   "frames": 80,
+   "held": 19,
+   "video": "bgcmp/b_pa123.mp4",
+   "thumb": "media/b_pa123_thumb.jpg",
+   "cells": {
+    "idsplat_bg": {
+     "status": "todo",
+     "where": "needs ffmpeg to read the web videos (no IDSplat renders left)"
+    },
+    "adgs_bg": {
+     "status": "done",
+     "ms": {
+      "native": {
+       "psnr": 26.322,
+       "train_psnr": 29.439
+      },
+      "video": {
+       "psnr": 30.35,
+       "train_psnr": 33.863
+      }
+     }
+    },
+    "idsplat_full": {
+     "status": "todo",
+     "where": "needs ffmpeg to read the web videos (no IDSplat renders left)"
+    },
+    "adgs_full": {
+     "status": "done",
+     "ms": {
+      "native": {
+       "psnr": 26.188,
+       "train_psnr": 29.5
+      },
+      "video": {
+       "psnr": 30.153,
+       "train_psnr": 33.986
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "b_pa102",
+   "dataset": "PandaSet",
+   "speed": "slow",
+   "short": "102",
+   "frames": 80,
+   "held": 19,
+   "video": "bgcmp/b_pa102.mp4",
+   "thumb": "media/b_pa102_thumb.jpg",
+   "cells": {
+    "idsplat_bg": {
+     "status": "todo",
+     "where": "needs ffmpeg to read the web videos (no IDSplat renders left)"
+    },
+    "adgs_bg": {
+     "status": "done",
+     "ms": {
+      "native": {
+       "psnr": 23.486,
+       "train_psnr": 29.295
+      },
+      "video": {
+       "psnr": 26.008,
+       "train_psnr": 33.083
+      }
+     }
+    },
+    "idsplat_full": {
+     "status": "todo",
+     "where": "needs ffmpeg to read the web videos (no IDSplat renders left)"
+    },
+    "adgs_full": {
+     "status": "done",
+     "ms": {
+      "native": {
+       "psnr": 23.571,
+       "train_psnr": 29.226
+      },
+      "video": {
+       "psnr": 26.124,
+       "train_psnr": 33.095
+      }
+     }
+    }
+   }
+  }
+ ],
+ "scales": [
+  {
+   "key": "native",
+   "label": "Native resolution",
+   "note": "Native resolution: render and GT at the dataset's image size."
+  },
+  {
+   "key": "video",
+   "label": "Video scale (640 px)",
+   "note": "Video scale: render, GT and mask resized to the 640 px panels of the web videos (bicubic, no codec). Downscaling averages away fine error, so these read higher than native."
+  }
+ ]
+}

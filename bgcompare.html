@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Background Comparison</title>
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body data-src="bgcompare.json">
+<header>
+  <div class="wrap">
+    <h1>Who learns the background better?</h1>
+    <p class="sub">Background-region PSNR for IDSplat and AD-GS, each trained on the background only and on the full scene.</p>
+  </div>
+</header>
+<main class="wrap">
+  <section class="panel">
+    <div class="bar">
+      <h2>Background PSNR per scene</h2>
+      <div class="seg" id="scale"></div>
+    </div>
+    <div class="legend big" id="ovlegend"></div>
+    <div class="ovwrap"><svg id="ovchart" class="ovchart"></svg></div>
+    <p class="note" id="scalenote"></p>
+  </section>
+  <section class="panel">
+    <div class="bar">
+      <h2>Results per scene</h2>
+      <div class="seg" id="metric"></div>
+    </div>
+    <div class="tablewrap"><table id="tbl"></table></div>
+    <p class="note">Every column is scored the same way, from full-resolution renders. Region: shadowDDRN mask == 0, i.e. everything except vehicles, their 10 px ring and their dynamic shadows; this is exactly the region the background-only runs were trained on. Score: pooled MSE over the split (not a mean of per-frame PSNR). Held-out frames are 4, 8, ...; the bar is held-out, the dot is train. "Video scale" resizes render, GT and mask to the 640 px panels of the comparison videos (bicubic, no codec), so the gap between the two scales is the resolution effect alone. All AD-GS runs include the camera and preprocessing fixes.</p>
+  </section>
+</main>
+<footer class="pagefoot">
+  <div class="wrap">
+    <nav><a href="index.html">Benchmark status</a><a href="background.html">Background training</a><a href="background_details.html">Details</a></nav>
+    <span id="updated"></span>
+  </div>
+</footer>
+<script src="app.js?v=3"></script>
+</body>
+</html>
