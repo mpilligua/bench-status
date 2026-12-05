@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 23:13 UTC",
+ "updated": "2026-12-05 01:11 UTC",
  "methods": [
   {
    "key": "adgs",
@@ -45,9 +45,9 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 94.3,
+     "progress": 99.6,
      "where": "A100 gpu018",
-     "since": "21:27 UTC"
+     "since": "23:19 UTC"
     }
    },
    "video": "bgcmp/b_wy1738.mp4",
@@ -109,10 +109,7 @@
      "route": "video"
     },
     "adgs_fix": {
-     "status": "running",
-     "progress": 19.9,
-     "where": "A100 gpu011",
-     "since": "22:48 UTC"
+     "status": "queued"
     }
    },
    "video": "bgcmp/b_wy6324.mp4",
@@ -272,10 +269,12 @@
      "route": "video"
     },
     "adgs_fix": {
-     "status": "running",
-     "progress": 98.4,
-     "where": "A100 gpu002",
-     "since": "21:24 UTC"
+     "status": "done",
+     "route": "renders",
+     "m": {
+      "psnr": 19.518,
+      "train_psnr": 32.393
+     }
     }
    },
    "video": "bgcmp/b_tsea5f.mp4",
@@ -467,9 +466,9 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 99.4,
+     "progress": 87.8,
      "where": "A100 gpu010",
-     "since": "21:06 UTC"
+     "since": "23:15 UTC"
     }
    },
    "video": "bgcmp/b_pa102.mp4",
