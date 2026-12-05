@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 11:08 UTC",
+ "updated": "2026-12-05 11:41 UTC",
  "methods": [
   {
    "key": "adgs_fix",
@@ -162,10 +162,75 @@
      }
     },
     "adgs_fix": {
-     "status": "running",
-     "progress": 67.7,
-     "where": "H200 preemptible",
-     "since": "10:01 UTC"
+     "status": "done",
+     "route": "renders",
+     "m": {
+      "psnr": 29.441379919554038,
+      "ssim": 0.902498776714007,
+      "lpips": 0.19737669453024864,
+      "views": 12,
+      "car_psnr": 24.409429617407405,
+      "car_ssim": 0.7803180714448293,
+      "car_lpips": 0.05265998902420203,
+      "car_views": 12,
+      "train_psnr": 37.44472377171971,
+      "train_views": 38,
+      "per_frame": [
+       {
+        "f": 4,
+        "psnr": 30.104
+       },
+       {
+        "f": 8,
+        "psnr": 29.972
+       },
+       {
+        "f": 12,
+        "psnr": 27.717
+       },
+       {
+        "f": 16,
+        "psnr": 29.847
+       },
+       {
+        "f": 20,
+        "psnr": 30.094
+       },
+       {
+        "f": 24,
+        "psnr": 29.946
+       },
+       {
+        "f": 28,
+        "psnr": 28.672
+       },
+       {
+        "f": 32,
+        "psnr": 28.423
+       },
+       {
+        "f": 36,
+        "psnr": 28.908
+       },
+       {
+        "f": 40,
+        "psnr": 30.277
+       },
+       {
+        "f": 44,
+        "psnr": 29.984
+       },
+       {
+        "f": 48,
+        "psnr": 29.352
+       }
+      ],
+      "v_held_bg": 30.484,
+      "v_held_dyn": 24.951,
+      "v_train_bg": 37.973,
+      "v_train_dyn": 33.876,
+      "route": "renders"
+     }
     }
    },
    "video": "media/b_wy1738.mp4",
@@ -315,7 +380,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 28.3,
+     "progress": 64.6,
      "where": "H200 preemptible",
      "since": "10:41 UTC"
     }
@@ -467,7 +532,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 8.6,
+     "progress": 40.1,
      "where": "H200 preemptible",
      "since": "11:00 UTC"
     }
@@ -619,9 +684,9 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 0.0,
-     "where": "H200 preemptible (computing flow)",
-     "since": "11:08 UTC"
+     "progress": 0.3,
+     "where": "A100 preemptible",
+     "since": "11:40 UTC"
     }
    },
    "video": "media/b_wy1357.mp4",
@@ -770,7 +835,10 @@
      }
     },
     "adgs_fix": {
-     "status": "queued"
+     "status": "running",
+     "progress": 0.0,
+     "where": "H200 preemptible (computing flow)",
+     "since": "11:38 UTC"
     }
    },
    "video": "media/b_tsf644.mp4",
