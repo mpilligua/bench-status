@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 12:16 UTC",
+ "updated": "2026-12-05 12:25 UTC",
  "methods": [
   {
    "key": "adgs_fix",
@@ -597,9 +597,9 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 72.1,
-     "where": "H200 preemptible",
-     "since": "11:00 UTC"
+     "progress": 0.4,
+     "where": "A100 preemptible",
+     "since": "12:24 UTC"
     }
    },
    "video": "media/b_wy6324.mp4",
@@ -749,7 +749,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 21.4,
+     "progress": 26.4,
      "where": "A100 preemptible",
      "since": "11:40 UTC"
     }
@@ -901,9 +901,9 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 40.6,
-     "where": "H200 preemptible",
-     "since": "11:42 UTC"
+     "progress": 0.5,
+     "where": "A100 preemptible",
+     "since": "12:24 UTC"
     }
    },
    "video": "media/b_tsf644.mp4",
@@ -1053,9 +1053,9 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 0.0,
-     "where": "H200 preemptible (computing flow)",
-     "since": "12:15 UTC"
+     "progress": 0.5,
+     "where": "H200 preemptible",
+     "since": "12:24 UTC"
     }
    },
    "video": "media/b_tsbd14.mp4",
