@@ -44,9 +44,12 @@
      "route": "video"
     },
     "adgs_fix": {
-     "status": "running",
-     "progress": 100.0,
-     "where": "finished, scoring pending"
+     "status": "done",
+     "route": "renders",
+     "m": {
+      "psnr": 28.423,
+      "train_psnr": 36.646
+     }
     }
    },
    "video": "bgcmp/b_wy1738.mp4",
@@ -470,7 +473,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 92.5,
+     "progress": 93.0,
      "where": "A100 gpu010",
      "since": "23:15 UTC"
     }
