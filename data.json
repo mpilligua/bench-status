@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 11:03 UTC",
+ "updated": "2026-12-05 11:08 UTC",
  "methods": [
   {
    "key": "adgs_fix",
@@ -163,7 +163,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 62.1,
+     "progress": 67.7,
      "where": "H200 preemptible",
      "since": "10:01 UTC"
     }
@@ -315,7 +315,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 22.2,
+     "progress": 28.3,
      "where": "H200 preemptible",
      "since": "10:41 UTC"
     }
@@ -467,7 +467,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 3.0,
+     "progress": 8.6,
      "where": "H200 preemptible",
      "since": "11:00 UTC"
     }
@@ -618,7 +618,10 @@
      }
     },
     "adgs_fix": {
-     "status": "queued"
+     "status": "running",
+     "progress": 0.0,
+     "where": "H200 preemptible (computing flow)",
+     "since": "11:08 UTC"
     }
    },
    "video": "media/b_wy1357.mp4",
