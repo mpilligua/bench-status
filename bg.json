@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 01:18 UTC",
+ "updated": "2026-12-05 01:33 UTC",
  "methods": [
   {
    "key": "adgs",
@@ -472,10 +472,12 @@
      "route": "video"
     },
     "adgs_fix": {
-     "status": "running",
-     "progress": 93.0,
-     "where": "A100 gpu010",
-     "since": "23:15 UTC"
+     "status": "done",
+     "route": "renders",
+     "m": {
+      "psnr": 23.486,
+      "train_psnr": 29.295
+     }
     }
    },
    "video": "bgcmp/b_pa102.mp4",
