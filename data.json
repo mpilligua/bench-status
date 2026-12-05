@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 15:28 UTC",
+ "updated": "2026-12-05 15:48 UTC",
  "methods": [
   {
    "key": "adgs_fix",
@@ -1682,7 +1682,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 39.3,
+     "progress": 52.4,
      "where": "A100 preemptible",
      "since": "14:29 UTC"
     }
@@ -2316,7 +2316,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 53.3,
+     "progress": 74.1,
      "where": "A100 preemptible",
      "since": "14:36 UTC"
     }
@@ -2467,10 +2467,75 @@
      }
     },
     "adgs_fix": {
-     "status": "running",
-     "progress": 71.8,
-     "where": "H100 preemptible",
-     "since": "14:43 UTC"
+     "status": "done",
+     "route": "renders",
+     "m": {
+      "psnr": 22.45895967226295,
+      "ssim": 0.7964161684115728,
+      "lpips": 0.20944052065412203,
+      "views": 12,
+      "car_psnr": 14.767478075311715,
+      "car_ssim": 0.5436585620045662,
+      "car_lpips": 0.1563123483210802,
+      "car_views": 12,
+      "train_psnr": 36.50153020087935,
+      "train_views": 38,
+      "per_frame": [
+       {
+        "f": 4,
+        "psnr": 19.019
+       },
+       {
+        "f": 8,
+        "psnr": 22.989
+       },
+       {
+        "f": 12,
+        "psnr": 22.508
+       },
+       {
+        "f": 16,
+        "psnr": 22.694
+       },
+       {
+        "f": 20,
+        "psnr": 22.678
+       },
+       {
+        "f": 24,
+        "psnr": 24.855
+       },
+       {
+        "f": 28,
+        "psnr": 21.72
+       },
+       {
+        "f": 32,
+        "psnr": 21.915
+       },
+       {
+        "f": 36,
+        "psnr": 23.183
+       },
+       {
+        "f": 40,
+        "psnr": 20.864
+       },
+       {
+        "f": 44,
+        "psnr": 22.068
+       },
+       {
+        "f": 48,
+        "psnr": 25.015
+       }
+      ],
+      "v_held_bg": 26.799,
+      "v_held_dyn": 15.475,
+      "v_train_bg": 37.675,
+      "v_train_dyn": 32.46,
+      "route": "renders"
+     }
     }
    },
    "video": "media/b_ki0020.mp4",
