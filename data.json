@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 10:57 UTC",
+ "updated": "2026-12-05 11:03 UTC",
  "methods": [
   {
    "key": "adgs_fix",
@@ -163,7 +163,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 56.0,
+     "progress": 62.1,
      "where": "H200 preemptible",
      "since": "10:01 UTC"
     }
@@ -315,7 +315,7 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 16.6,
+     "progress": 22.2,
      "where": "H200 preemptible",
      "since": "10:41 UTC"
     }
@@ -467,9 +467,9 @@
     },
     "adgs_fix": {
      "status": "running",
-     "progress": 0.0,
-     "where": "H200 preemptible (computing flow)",
-     "since": "10:56 UTC"
+     "progress": 3.0,
+     "where": "H200 preemptible",
+     "since": "11:00 UTC"
     }
    },
    "video": "media/b_wy6324.mp4",
@@ -2199,10 +2199,103 @@
      }
     },
     "adgs_fix": {
-     "status": "running",
-     "progress": 100.0,
-     "where": "A100",
-     "since": "08:16 UTC"
+     "status": "done",
+     "route": "renders",
+     "m": {
+      "psnr": 25.54568362854024,
+      "ssim": 0.7443662662255136,
+      "lpips": 0.20187609446676155,
+      "views": 19,
+      "car_psnr": 21.740845802525648,
+      "car_ssim": 0.6819913512782046,
+      "car_lpips": 0.06827898441176665,
+      "car_views": 19,
+      "train_psnr": 29.23065466558713,
+      "train_views": 61,
+      "per_frame": [
+       {
+        "f": 4,
+        "psnr": 24.586
+       },
+       {
+        "f": 8,
+        "psnr": 25.905
+       },
+       {
+        "f": 12,
+        "psnr": 25.56
+       },
+       {
+        "f": 16,
+        "psnr": 24.509
+       },
+       {
+        "f": 20,
+        "psnr": 25.086
+       },
+       {
+        "f": 24,
+        "psnr": 25.131
+       },
+       {
+        "f": 28,
+        "psnr": 26.321
+       },
+       {
+        "f": 32,
+        "psnr": 25.872
+       },
+       {
+        "f": 36,
+        "psnr": 25.767
+       },
+       {
+        "f": 40,
+        "psnr": 24.939
+       },
+       {
+        "f": 44,
+        "psnr": 26.799
+       },
+       {
+        "f": 48,
+        "psnr": 26.393
+       },
+       {
+        "f": 52,
+        "psnr": 23.256
+       },
+       {
+        "f": 56,
+        "psnr": 24.517
+       },
+       {
+        "f": 60,
+        "psnr": 27.197
+       },
+       {
+        "f": 64,
+        "psnr": 25.8
+       },
+       {
+        "f": 68,
+        "psnr": 24.657
+       },
+       {
+        "f": 72,
+        "psnr": 25.767
+       },
+       {
+        "f": 76,
+        "psnr": 27.304
+       }
+      ],
+      "v_held_bg": 26.188,
+      "v_held_dyn": 21.662,
+      "v_train_bg": 29.5,
+      "v_train_dyn": 26.776,
+      "route": "renders"
+     }
     }
    },
    "video": "media/b_pa123.mp4",
