@@ -44,6 +44,12 @@
       <div class="vcard"><img loading="lazy" src="vehicles/b_pa123/obj13_occlusion.webp" alt="vehicle 13 occlusion"><div class="meta"><span><b>Vehicle 13</b> · 2 of 59 frames flagged</span></div></div>
     </div>
   </section>
+  <section class="panel">
+    <div class="bar"><h2>Joint background fine-tune: where the error drops (PandaSet 123)</h2></div>
+    <p class="note">AD-GS bg-only resumed for 10k iterations with only the vehicle masks, our rendered vehicles and the vehicles' shadow regions excluded (before: vehicles + 10 px ring + dynamic shadows). Our fix9 vehicles composited over the old and the new background, no shadow stage. Green = squared error lower with the new background, red = higher. Held-out frames.</p>
+    <img loading="lazy" src="vehicles/b_pa123/bgjoint_gain_mean.jpg" alt="mean error change" style="width:100%;border-radius:8px">
+    <img loading="lazy" src="vehicles/b_pa123/bgjoint_gain_frames.jpg" alt="per-frame error change" style="width:100%;border-radius:8px;margin-top:8px">
+  </section>
 </main>
 <footer class="pagefoot">
   <div class="wrap">
