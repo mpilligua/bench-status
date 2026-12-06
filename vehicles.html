@@ -18,7 +18,7 @@
 <header>
   <div class="wrap">
     <h1>Learned vehicles</h1>
-    <p class="sub">Our pipeline, one model per vehicle. Each clip follows the vehicle: GT, our full result (vehicle + learned shadow and appearance over the background), and the same before the shadow stage. Red frame = held-out frame.</p>
+    <p class="sub">Our pipeline, one model per vehicle. Each clip follows the vehicle: GT, our full result with the fix9 init (vehicle + learned shadow and appearance over the AD-GS background), the same before the shadow stage, and the vehicle trained from the combined init (no shadow stage yet). Red frame = held-out frame.</p>
   </div>
 </header>
 <main class="wrap">
@@ -53,7 +53,7 @@
 </footer>
 <script>
 const NAMES = { b_pa123: "PandaSet 123", b_pa102: "PandaSet 102" };
-const METHOD = { "ours_final,ours": "fix9 init, AD-GS background, with / without learned shadows" };
+const METHOD = { "ours_final,ours": "fix9 init, AD-GS background, with / without learned shadows", "ours_final,ours,ours_combined": "fix9 init with / without shadows, combined init without shadows" };
 let DATA = {}, CUR = null;
 const f2 = (v) => (v == null ? "–" : v.toFixed(2));
 function show(s) {
@@ -66,7 +66,7 @@ function show(s) {
   const g = document.getElementById("grid"); g.innerHTML = "";
   for (const v of vs) {
     const c = document.createElement("div"); c.className = "vcard";
-    c.innerHTML = `<img loading="lazy" src="${v.clip}" alt="vehicle ${v.id}"><div class="meta"><span><b>Vehicle ${v.id}</b> · ${v.frames} frames (${v.held_frames} held-out)</span><span>held-out <b>${f2(v.held_psnr)}</b> · train ${f2(v.train_psnr)} dB</span></div>`;
+    c.innerHTML = `<img loading="lazy" src="${v.clip}" alt="vehicle ${v.id}"><div class="meta"><span><b>Vehicle ${v.id}</b> · ${v.frames} frames (${v.held_frames} held-out)</span><span>held-out (fix9) <b>${f2(v.held_psnr)}</b> · train ${f2(v.train_psnr)} dB</span></div>`;
     g.append(c);
   }
 }
