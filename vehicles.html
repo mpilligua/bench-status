@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Learned Vehicles</title>
+<link rel="stylesheet" href="style.css?v=3">
+<style>
+.vgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 12px; margin: 12px 0; }
+.vcard { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px; }
+.vcard img { width: 100%; height: auto; display: block; border-radius: 6px; }
+.vcard .meta { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); margin-top: 6px; }
+.vcard .meta b { color: var(--ink); }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Learned vehicles</h1>
+    <p class="sub">Our pipeline, one model per vehicle. Each clip follows the vehicle: GT crop on the left, our composite (vehicle over the background) on the right. Red frame = held-out frame.</p>
+  </div>
+</header>
+<main class="wrap">
+  <section class="panel">
+    <div class="bar"><h2 id="title">Scene</h2><div class="seg" id="scenes"></div></div>
+    <p class="note" id="info"></p>
+    <div class="vgrid" id="grid"></div>
+    <p class="note">PSNR per vehicle is computed inside the vehicle's mask on its crop (held-out = frames 4, 8, ..., pose from neighbouring frames; train = frames used for fitting). Vehicles without held-out views show "–". Crop boxes come from the dataset masks and are used only to place the camera.</p>
+  </section>
+</main>
+<footer class="pagefoot">
+  <div class="wrap">
+    <nav><a href="index.html">Benchmark status</a><a href="background.html">Background training</a><a href="bgcompare.html">Background comparison</a></nav>
+    <span id="updated"></span>
+  </div>
+</footer>
+<script>
+const NAMES = { b_pa123: "PandaSet 123", b_pa102: "PandaSet 102" };
+let DATA = {}, CUR = null;
+const f2 = (v) => (v == null ? "–" : v.toFixed(2));
+function show(s) {
+  CUR = s;
+  document.querySelectorAll("#scenes button").forEach((b) => b.classList.toggle("on", b.dataset.s === s));
+  const d = DATA[s], vs = d.vehicles;
+  document.getElementById("title").textContent = NAMES[s] || s;
+  const h = vs.filter((v) => v.held_psnr != null).map((v) => v.held_psnr);
+  document.getElementById("info").textContent = `${vs.length} vehicles · method: ${d.method} · mean held-out vehicle PSNR ${h.length ? (h.reduce((a, b) => a + b, 0) / h.length).toFixed(2) : "–"} dB over ${h.length} vehicles with held-out views`;
+  const g = document.getElementById("grid"); g.innerHTML = "";
+  for (const v of vs) {
+    const c = document.createElement("div"); c.className = "vcard";
+    c.innerHTML = `<img loading="lazy" src="${v.clip}" alt="vehicle ${v.id}"><div class="meta"><span><b>Vehicle ${v.id}</b> · ${v.frames} frames (${v.held_frames} held-out)</span><span>held-out <b>${f2(v.held_psnr)}</b> · train ${f2(v.train_psnr)} dB</span></div>`;
+    g.append(c);
+  }
+}
+fetch("vehicles.json?t=" + Date.now()).then((r) => r.json()).then((d) => {
+  DATA = d; const seg = document.getElementById("scenes");
+  for (const s of Object.keys(d)) { const b = document.createElement("button"); b.textContent = NAMES[s] || s; b.dataset.s = s; b.onclick = () => show(s); seg.append(b); }
+  show(Object.keys(d)[0]);
+});
+</script>
+</body>
+</html>

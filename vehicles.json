@@ -1,0 +1,295 @@
+{
+ "b_pa123": {
+  "method": "ours",
+  "vehicles": [
+   {
+    "id": 1,
+    "clip": "vehicles/b_pa123/obj1.webp",
+    "frames": 11,
+    "held_frames": 2,
+    "held_psnr": 21.23,
+    "train_psnr": 24.82,
+    "gaussians": 3724
+   },
+   {
+    "id": 2,
+    "clip": "vehicles/b_pa123/obj2.webp",
+    "frames": 19,
+    "held_frames": 4,
+    "held_psnr": 18.88,
+    "train_psnr": 22.82,
+    "gaussians": 4671
+   },
+   {
+    "id": 3,
+    "clip": "vehicles/b_pa123/obj3.webp",
+    "frames": 2,
+    "held_frames": 0,
+    "held_psnr": null,
+    "train_psnr": 30.36,
+    "gaussians": 1976
+   },
+   {
+    "id": 4,
+    "clip": "vehicles/b_pa123/obj4.webp",
+    "frames": 80,
+    "held_frames": 19,
+    "held_psnr": 21.72,
+    "train_psnr": 24.12,
+    "gaussians": 163807
+   },
+   {
+    "id": 5,
+    "clip": "vehicles/b_pa123/obj5.webp",
+    "frames": 19,
+    "held_frames": 3,
+    "held_psnr": 18.91,
+    "train_psnr": 22.27,
+    "gaussians": 16002
+   },
+   {
+    "id": 6,
+    "clip": "vehicles/b_pa123/obj6.webp",
+    "frames": 17,
+    "held_frames": 4,
+    "held_psnr": 18.62,
+    "train_psnr": 21.98,
+    "gaussians": 4421
+   },
+   {
+    "id": 7,
+    "clip": "vehicles/b_pa123/obj7.webp",
+    "frames": 80,
+    "held_frames": 19,
+    "held_psnr": 20.7,
+    "train_psnr": 23.55,
+    "gaussians": 58213
+   },
+   {
+    "id": 8,
+    "clip": "vehicles/b_pa123/obj8.webp",
+    "frames": 80,
+    "held_frames": 19,
+    "held_psnr": 17.16,
+    "train_psnr": 19.34,
+    "gaussians": 21479
+   },
+   {
+    "id": 9,
+    "clip": "vehicles/b_pa123/obj9.webp",
+    "frames": 23,
+    "held_frames": 5,
+    "held_psnr": 16.76,
+    "train_psnr": 20.4,
+    "gaussians": 1637
+   },
+   {
+    "id": 10,
+    "clip": "vehicles/b_pa123/obj10.webp",
+    "frames": 20,
+    "held_frames": 4,
+    "held_psnr": 15.31,
+    "train_psnr": 18.15,
+    "gaussians": 2284
+   },
+   {
+    "id": 11,
+    "clip": "vehicles/b_pa123/obj11.webp",
+    "frames": 80,
+    "held_frames": 19,
+    "held_psnr": 17.6,
+    "train_psnr": 20.62,
+    "gaussians": 14861
+   },
+   {
+    "id": 12,
+    "clip": "vehicles/b_pa123/obj12.webp",
+    "frames": 77,
+    "held_frames": 18,
+    "held_psnr": 14.87,
+    "train_psnr": 17.16,
+    "gaussians": 310
+   },
+   {
+    "id": 13,
+    "clip": "vehicles/b_pa123/obj13.webp",
+    "frames": 77,
+    "held_frames": 18,
+    "held_psnr": 18.67,
+    "train_psnr": 20.18,
+    "gaussians": 1900
+   },
+   {
+    "id": 14,
+    "clip": "vehicles/b_pa123/obj14.webp",
+    "frames": 75,
+    "held_frames": 18,
+    "held_psnr": 18.27,
+    "train_psnr": 20.93,
+    "gaussians": 1653
+   },
+   {
+    "id": 15,
+    "clip": "vehicles/b_pa123/obj15.webp",
+    "frames": 33,
+    "held_frames": 8,
+    "held_psnr": 19.79,
+    "train_psnr": 21.88,
+    "gaussians": 5316
+   },
+   {
+    "id": 16,
+    "clip": "vehicles/b_pa123/obj16.webp",
+    "frames": 7,
+    "held_frames": 1,
+    "held_psnr": 16.51,
+    "train_psnr": 16.72,
+    "gaussians": 74
+   },
+   {
+    "id": 17,
+    "clip": "vehicles/b_pa123/obj17.webp",
+    "frames": 2,
+    "held_frames": 1,
+    "held_psnr": 14.41,
+    "train_psnr": 23.64,
+    "gaussians": 143
+   },
+   {
+    "id": 18,
+    "clip": "vehicles/b_pa123/obj18.webp",
+    "frames": 50,
+    "held_frames": 12,
+    "held_psnr": 16.3,
+    "train_psnr": 16.8,
+    "gaussians": 789
+   },
+   {
+    "id": 19,
+    "clip": "vehicles/b_pa123/obj19.webp",
+    "frames": 67,
+    "held_frames": 16,
+    "held_psnr": 16.83,
+    "train_psnr": 19.8,
+    "gaussians": 3384
+   },
+   {
+    "id": 20,
+    "clip": "vehicles/b_pa123/obj20.webp",
+    "frames": 5,
+    "held_frames": 1,
+    "held_psnr": 17.04,
+    "train_psnr": 18.29,
+    "gaussians": 48
+   },
+   {
+    "id": 21,
+    "clip": "vehicles/b_pa123/obj21.webp",
+    "frames": 4,
+    "held_frames": 1,
+    "held_psnr": 18.31,
+    "train_psnr": 21.38,
+    "gaussians": 148
+   },
+   {
+    "id": 22,
+    "clip": "vehicles/b_pa123/obj22.webp",
+    "frames": 3,
+    "held_frames": 1,
+    "held_psnr": 14.05,
+    "train_psnr": 20.72,
+    "gaussians": 35
+   },
+   {
+    "id": 23,
+    "clip": "vehicles/b_pa123/obj23.webp",
+    "frames": 4,
+    "held_frames": 1,
+    "held_psnr": 15.25,
+    "train_psnr": 17.66,
+    "gaussians": 70
+   },
+   {
+    "id": 24,
+    "clip": "vehicles/b_pa123/obj24.webp",
+    "frames": 4,
+    "held_frames": 1,
+    "held_psnr": 14.74,
+    "train_psnr": 16.36,
+    "gaussians": 47
+   },
+   {
+    "id": 25,
+    "clip": "vehicles/b_pa123/obj25.webp",
+    "frames": 47,
+    "held_frames": 11,
+    "held_psnr": 17.25,
+    "train_psnr": 18.31,
+    "gaussians": 504
+   },
+   {
+    "id": 26,
+    "clip": "vehicles/b_pa123/obj26.webp",
+    "frames": 2,
+    "held_frames": 0,
+    "held_psnr": null,
+    "train_psnr": 21.35,
+    "gaussians": 92
+   },
+   {
+    "id": 27,
+    "clip": "vehicles/b_pa123/obj27.webp",
+    "frames": 7,
+    "held_frames": 2,
+    "held_psnr": 14.36,
+    "train_psnr": 15.26,
+    "gaussians": 89
+   },
+   {
+    "id": 28,
+    "clip": "vehicles/b_pa123/obj28.webp",
+    "frames": 1,
+    "held_frames": 0,
+    "held_psnr": null,
+    "train_psnr": 18.67,
+    "gaussians": 36
+   },
+   {
+    "id": 29,
+    "clip": "vehicles/b_pa123/obj29.webp",
+    "frames": 18,
+    "held_frames": 5,
+    "held_psnr": 12.75,
+    "train_psnr": 17.26,
+    "gaussians": 624
+   },
+   {
+    "id": 30,
+    "clip": "vehicles/b_pa123/obj30.webp",
+    "frames": 20,
+    "held_frames": 5,
+    "held_psnr": 16.48,
+    "train_psnr": 19.94,
+    "gaussians": 142
+   },
+   {
+    "id": 31,
+    "clip": "vehicles/b_pa123/obj31.webp",
+    "frames": 3,
+    "held_frames": 1,
+    "held_psnr": 9.27,
+    "train_psnr": 18.0,
+    "gaussians": 67
+   },
+   {
+    "id": 32,
+    "clip": "vehicles/b_pa123/obj32.webp",
+    "frames": 6,
+    "held_frames": 1,
+    "held_psnr": 22.19,
+    "train_psnr": 22.57,
+    "gaussians": 766
+   }
+  ]
+ }
+}
