@@ -7,7 +7,7 @@
 <title>Learned Vehicles</title>
 <link rel="stylesheet" href="style.css?v=3">
 <style>
-.vgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr)); gap: 12px; margin: 12px 0; }
+.vgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 520px), 1fr)); gap: 12px; margin: 12px 0; }
 .vcard { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px; }
 .vcard img { width: 100%; height: auto; display: block; border-radius: 6px; }
 .vcard .meta { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); margin-top: 6px; }
@@ -18,7 +18,7 @@
 <header>
   <div class="wrap">
     <h1>Learned vehicles</h1>
-    <p class="sub">Our pipeline, one model per vehicle. Each clip follows the vehicle: GT crop on the left, our composite (vehicle over the background) on the right. Red frame = held-out frame.</p>
+    <p class="sub">Our pipeline, one model per vehicle. Each clip follows the vehicle: GT, our full result (vehicle + learned shadow and appearance over the background), and the same before the shadow stage. Red frame = held-out frame.</p>
   </div>
 </header>
 <main class="wrap">
@@ -53,6 +53,7 @@
 </footer>
 <script>
 const NAMES = { b_pa123: "PandaSet 123", b_pa102: "PandaSet 102" };
+const METHOD = { "ours_final,ours": "fix9 init, AD-GS background, with / without learned shadows" };
 let DATA = {}, CUR = null;
 const f2 = (v) => (v == null ? "–" : v.toFixed(2));
 function show(s) {
@@ -61,7 +62,7 @@ function show(s) {
   const d = DATA[s], vs = d.vehicles;
   document.getElementById("title").textContent = NAMES[s] || s;
   const h = vs.filter((v) => v.held_psnr != null).map((v) => v.held_psnr);
-  document.getElementById("info").textContent = `${vs.length} vehicles · method: ${d.method} · mean held-out vehicle PSNR ${h.length ? (h.reduce((a, b) => a + b, 0) / h.length).toFixed(2) : "–"} dB over ${h.length} vehicles with held-out views`;
+  document.getElementById("info").textContent = `${vs.length} vehicles · ${METHOD[d.method] || d.method} · mean held-out vehicle PSNR ${h.length ? (h.reduce((a, b) => a + b, 0) / h.length).toFixed(2) : "–"} dB over ${h.length} vehicles with held-out views`;
   const g = document.getElementById("grid"); g.innerHTML = "";
   for (const v of vs) {
     const c = document.createElement("div"); c.className = "vcard";

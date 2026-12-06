@@ -1,6 +1,6 @@
 {
  "b_pa123": {
-  "method": "ours",
+  "method": "ours_final,ours",
   "vehicles": [
    {
     "id": 1,
