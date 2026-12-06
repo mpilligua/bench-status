@@ -36,6 +36,14 @@
       <div class="vcard"><img loading="lazy" src="vehicles/b_pa123/obj13_init_compare.webp" alt="vehicle 13"><div class="meta"><span><b>Vehicle 13</b> · seen from the front, does not turn</span></div></div>
     </div>
   </section>
+  <section class="panel">
+    <div class="bar"><h2>Occlusion cues per frame (PandaSet 123)</h2></div>
+    <p class="note">Training frames only (held-out frames never reach the object init). Transparent mask: green = usable, orange = flagged occluded or cut. Red = mask boundary pixels with something in front of the vehicle (a closer masked vehicle, or a closer DA3 surface beside / above it; ignored under the car, where the road is always closer). occ = red share of the boundary; vis = mask area &times; distance&sup2;, relative to the clip maximum. Flag: occ &gt; 0.12, vis &lt; 0.45, or mask touching the image border.</p>
+    <div class="vgrid">
+      <div class="vcard"><img loading="lazy" src="vehicles/b_pa123/obj18_occlusion.webp" alt="vehicle 18 occlusion"><div class="meta"><span><b>Vehicle 18</b> · 21 of 39 frames flagged</span></div></div>
+      <div class="vcard"><img loading="lazy" src="vehicles/b_pa123/obj13_occlusion.webp" alt="vehicle 13 occlusion"><div class="meta"><span><b>Vehicle 13</b> · 23 of 59 frames flagged</span></div></div>
+    </div>
+  </section>
 </main>
 <footer class="pagefoot">
   <div class="wrap">
