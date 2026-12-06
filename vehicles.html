@@ -7,7 +7,7 @@
 <title>Learned Vehicles</title>
 <link rel="stylesheet" href="style.css?v=3">
 <style>
-.vgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 12px; margin: 12px 0; }
+.vgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr)); gap: 12px; margin: 12px 0; }
 .vcard { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px; }
 .vcard img { width: 100%; height: auto; display: block; border-radius: 6px; }
 .vcard .meta { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); margin-top: 6px; }
@@ -27,6 +27,14 @@
     <p class="note" id="info"></p>
     <div class="vgrid" id="grid"></div>
     <p class="note">PSNR per vehicle is computed inside the vehicle's mask on its crop (held-out = frames 4, 8, ..., pose from neighbouring frames; train = frames used for fitting). Vehicles without held-out views show "–". Crop boxes come from the dataset masks and are used only to place the camera.</p>
+  </section>
+  <section class="panel">
+    <div class="bar"><h2>Object init comparison (PandaSet 123)</h2></div>
+    <p class="note">Same vehicle trained from three initialisations: fix9 (each frame registered against the whole accumulated cloud), consecutive frames only (each frame against its 3 previous registered neighbours), combined (both, the global one preferred, with a kinematic limit on the yaw step and the seed = largest uncut mask). Shown on white: GT inside the vehicle mask, our render of the vehicle alone. Red frame = held-out. Where the GT shows only part of the car, it is occluded in that frame.</p>
+    <div class="vgrid">
+      <div class="vcard"><img loading="lazy" src="vehicles/b_pa123/obj18_init_compare.webp" alt="vehicle 18"><div class="meta"><span><b>Vehicle 18</b> · goes straight, then turns right</span></div></div>
+      <div class="vcard"><img loading="lazy" src="vehicles/b_pa123/obj13_init_compare.webp" alt="vehicle 13"><div class="meta"><span><b>Vehicle 13</b> · seen from the front, does not turn</span></div></div>
+    </div>
   </section>
 </main>
 <footer class="pagefoot">
