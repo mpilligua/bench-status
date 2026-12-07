@@ -12,6 +12,7 @@
 .vcard img { width: 100%; height: auto; display: block; border-radius: 6px; }
 .vcard .meta { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); margin-top: 6px; }
 .vcard .meta b { color: var(--ink); }
+.tbl{border-collapse:collapse;margin:8px 0;font-size:14px}.tbl td,.tbl th{border:1px solid #8884;padding:4px 10px;text-align:left}
 </style>
 </head>
 <body>
@@ -49,6 +50,23 @@
     <p class="note">AD-GS bg-only resumed for 10k iterations with only the vehicle masks, our rendered vehicles and the vehicles' shadow regions excluded (before: vehicles + 10 px ring + dynamic shadows). Our fix9 vehicles composited over the old and the new background, no shadow stage. Green = squared error lower with the new background, red = higher. Held-out frames.</p>
     <img loading="lazy" src="vehicles/b_pa123/bgjoint_gain_mean.jpg" alt="mean error change" style="width:100%;border-radius:8px">
     <img loading="lazy" src="vehicles/b_pa123/bgjoint_gain_frames.jpg" alt="per-frame error change" style="width:100%;border-radius:8px;margin-top:8px">
+  </section>
+  <section class="wrap">
+    <div class="bar"><h2>Ring + shadow diagnosis: joint background vs AD-GS background (PandaSet 123)</h2></div>
+    <p class="note">Held-out frames, pooled over the ring+shadow region (shadowDDRN outside the vehicle masks). Signed = mean luminance of render minus GT (positive = too bright). The shadow stage on the joint background learned a global shadow tint of [0, 0, 0]: the sigmoid saturated and every shadow was switched off, so the background fine-tune afterwards painted a time-averaged dark smear into the static background instead. Fixed (tint floor 0.3) and rerunning.</p>
+    <table class="tbl"><tr><th>Variant</th><th>ring PSNR</th><th>signed</th><th>background PSNR</th></tr>
+      <tr><td>AD-GS full</td><td>21.40</td><td>+0.008</td><td>26.19</td></tr>
+      <tr><td>AD-GS bg-only + vehicles</td><td>14.92</td><td>+0.077</td><td>26.30</td></tr>
+      <tr><td>AD-GS bg-only + vehicles + shadows (tint [1, 1, 0.95])</td><td>19.62</td><td>+0.007</td><td>26.32</td></tr>
+      <tr><td>joint bg + vehicles</td><td>16.78</td><td>+0.050</td><td>26.25</td></tr>
+      <tr><td>joint bg + vehicles + shadows (tint [0, 0, 0])</td><td>17.28</td><td>+0.044</td><td>26.25</td></tr>
+      <tr><td>final bg fine-tuned after shadows</td><td>19.15</td><td>+0.023</td><td>26.15</td></tr></table>
+    <p class="note">Crops at the 3 held-out frames where the joint variant loses most in the ring. Rows: GT / AD-GS full; AD-GS bg-only; joint bg; final bg. Error maps: squared error, cyan = ring+shadow outline; ring PSNR of the crop in each label.</p>
+    <img loading="lazy" src="vehicles/b_pa123/ringdiag_0.jpg" alt="ring diagnosis frame A" style="width:100%;border-radius:8px">
+    <img loading="lazy" src="vehicles/b_pa123/ringdiag_1.jpg" alt="ring diagnosis frame B" style="width:100%;border-radius:8px;margin-top:8px">
+    <img loading="lazy" src="vehicles/b_pa123/ringdiag_2.jpg" alt="ring diagnosis frame C" style="width:100%;border-radius:8px;margin-top:8px">
+    <p class="note">Where the final background fine-tune changes the error (vs joint bg + shadows, mean over held-out frames).</p>
+    <img loading="lazy" src="vehicles/b_pa123/bgfinal_gain_mean.jpg" alt="final bg fine-tune error change" style="width:100%;border-radius:8px">
   </section>
 </main>
 <footer class="pagefoot">

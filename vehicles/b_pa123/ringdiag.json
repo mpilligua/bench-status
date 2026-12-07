@@ -1,0 +1,37 @@
+{
+ "adgs": {
+  "ring_psnr": 21.399180986656706,
+  "ring_mean_signed_lum": 0.00795703724857985,
+  "bg_psnr": 26.187693285492486
+ },
+ "fin_old": {
+  "ring_psnr": 19.61782073198408,
+  "ring_mean_signed_lum": 0.0067180775158486505,
+  "bg_psnr": 26.320938160989698
+ },
+ "fin_joint": {
+  "ring_psnr": 17.28139164895335,
+  "ring_mean_signed_lum": 0.04400418874771787,
+  "bg_psnr": 26.24630710033978
+ },
+ "fin_final": {
+  "ring_psnr": 19.14863703877389,
+  "ring_mean_signed_lum": 0.022970281419946226,
+  "bg_psnr": 26.154713548445816
+ },
+ "cars_old": {
+  "ring_psnr": 14.92107571276605,
+  "ring_mean_signed_lum": 0.07677452822201437,
+  "bg_psnr": 26.301056078915757
+ },
+ "cars_joint": {
+  "ring_psnr": 16.779749414726375,
+  "ring_mean_signed_lum": 0.04987366173565112,
+  "bg_psnr": 26.248275730492132
+ },
+ "shadow_stage_lum_change_in_ring": {
+  "old_bg": -0.07005644875001697,
+  "joint_bg": -0.00586947344795976
+ },
+ "joint_minus_old_bg_lum_in_ring": -0.02854501145998136
+}
