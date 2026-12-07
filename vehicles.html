@@ -82,8 +82,29 @@
       <tr><td>Bound: best smooth darkening per pixel from GT (7 px)</td><td>19.61</td></tr><tr><td>Bound: best darkening per pixel from GT</td><td>22.91</td></tr>
       <tr><td>AD-GS</td><td>24.15</td></tr></table>
     <img loading="lazy" src="vehicles/b_pa123/shadow_models_car8.jpg" alt="vehicle 8 shadow models" style="width:100%;border-radius:8px">
+    <p class="note">Every variant tried, on two held-out frames. Road texture (3D) = one shadow texture on the road plane in the car frame (ground height from DA3 or from the car's lowest Gaussians; 2.5 m or 8 m around the car). Car shape + sun = the car's Gaussians dropped on the road along a sun direction (grid search), only the strength learned. Bounds use GT and are not methods.</p>
+    <img loading="lazy" src="vehicles/b_pa123/shadow_all_car8_f28.jpg" alt="all variants frame 28" style="width:100%;border-radius:8px;margin-top:8px">
+    <img loading="lazy" src="vehicles/b_pa123/shadow_all_car8_f52.jpg" alt="all variants frame 52" style="width:100%;border-radius:8px;margin-top:8px">
+    <p class="note">Why the 3D road shadow fails for this vehicle: the darkening seen in frame 39 stored in each coordinate system and drawn into later frames. On the road plane it no longer lands on the shadow one frame later; attached to the silhouette it does.</p>
+    <img loading="lazy" src="vehicles/b_pa123/shadow_check_ground_car8.jpg" alt="consistency road plane" style="width:100%;border-radius:8px;margin-top:8px">
+    <img loading="lazy" src="vehicles/b_pa123/shadow_check_sil_car8.jpg" alt="consistency silhouette" style="width:100%;border-radius:8px;margin-top:8px">
+    <p class="note">Training diagnostics (train frames): initial and learned texture, needed vs learned darkening, result.</p>
+    <img loading="lazy" src="vehicles/b_pa123/shadow_debug_obj8_tex_big_da3.jpg" alt="debug road texture" style="width:100%;border-radius:8px;margin-top:8px">
+    <img loading="lazy" src="vehicles/b_pa123/shadow_debug_obj8_geom_da3.jpg" alt="debug car shape" style="width:100%;border-radius:8px;margin-top:8px">
+    <img loading="lazy" src="vehicles/b_pa123/shadow_debug_obj8_sil.jpg" alt="debug silhouette" style="width:100%;border-radius:8px;margin-top:8px">
     <p class="note">Where the final background fine-tune changes the error (vs joint bg + shadows, mean over held-out frames).</p>
     <img loading="lazy" src="vehicles/b_pa123/bgfinal_gain_mean.jpg" alt="final bg fine-tune error change" style="width:100%;border-radius:8px">
+  </section>
+  <section class="wrap">
+    <div class="bar"><h2>PandaSet 123: final result vs AD-GS</h2></div>
+    <table class="tbl"><tr><th>Method</th><th>PSNR</th><th>SSIM</th><th>LPIPS</th><th>car PSNR</th></tr>
+      <tr><td>AD-GS</td><td>25.55</td><td>0.744</td><td>0.202</td><td>21.74</td></tr>
+      <tr><td>Ours, AD-GS bg + shadows</td><td>25.48</td><td>0.749</td><td>0.205</td><td>21.70</td></tr>
+      <tr><td>Ours, joint bg + shadows (tint fixed)</td><td>25.56</td><td>0.750</td><td>0.203</td><td>21.79</td></tr>
+      <tr><td><b>Ours, joint bg + shadows + bg fine-tuned after shadows</b></td><td><b>25.60</b></td><td><b>0.750</b></td><td><b>0.201</b></td><td><b>21.88</b></td></tr></table>
+    <p class="note">Held-out frames (19 views). Shadow stage: current model (road texture per frame), not yet the silhouette-relative one.</p>
+    <img loading="lazy" src="vehicles/b_pa123/final_vs_adgs_mean.jpg" alt="final vs AD-GS mean" style="width:100%;border-radius:8px;margin-top:8px">
+    <img loading="lazy" src="vehicles/b_pa123/final_vs_adgs_frames.jpg" alt="final vs AD-GS frames" style="width:100%;border-radius:8px;margin-top:8px">
   </section>
 </main>
 <footer class="pagefoot">
