@@ -26,6 +26,7 @@
   <section class="panel">
     <div class="bar"><h2 id="title">Scene</h2><div class="seg" id="scenes"></div></div>
     <p class="note" id="info"></p>
+    <p class="note">Tip: hover any image or clip for a magnifier; Shift + mouse wheel changes the zoom, <b>z</b> switches it off.</p>
     <div class="vgrid" id="grid"></div>
     <p class="note">PSNR per vehicle is computed inside the vehicle's mask on its crop (held-out = frames 4, 8, ..., pose from neighbouring frames; train = frames used for fitting). Vehicles without held-out views show "–". Crop boxes come from the dataset masks and are used only to place the camera.</p>
   </section>
@@ -65,7 +66,12 @@
     <img loading="lazy" src="vehicles/b_pa123/ringdiag_0.jpg" alt="ring diagnosis frame A" style="width:100%;border-radius:8px">
     <img loading="lazy" src="vehicles/b_pa123/ringdiag_1.jpg" alt="ring diagnosis frame B" style="width:100%;border-radius:8px;margin-top:8px">
     <img loading="lazy" src="vehicles/b_pa123/ringdiag_2.jpg" alt="ring diagnosis frame C" style="width:100%;border-radius:8px;margin-top:8px">
-    <p class="note">Problem car for shadows: vehicle 8 (white SUV ahead, 61 train / 19 held-out frames). Held-out ring split: below the car (road / shadow) ours + shadow 17.20 dB (signed +0.038, too bright) vs AD-GS 24.15; around the car (background in the ring) 17.46 vs 22.01. For comparison vehicles 4 / 7 below: ours 23.8 / 24.2 vs AD-GS 19.7 / 22.4. Columns: GT, masks, bg only, AD-GS, ours without / with shadow (ring PSNR of the crop), error maps.</p>
+    <p class="note">Problem vehicle for shadows: vehicle 8 (white SUV ahead). Each vehicle's ring + shadow split into <b>below</b> the car (road and shadow) and <b>around</b> it (background inside the ring); held-out PSNR in dB, mean luminance error in brackets (positive = too bright).</p>
+    <table class="tbl"><tr><th>Vehicle</th><th>below: AD-GS</th><th>below: ours + shadow</th><th>around: AD-GS</th><th>around: ours + shadow</th></tr>
+      <tr><td>4 (large)</td><td>19.66</td><td><b>23.76</b> (+0.005)</td><td><b>22.20</b></td><td>20.21</td></tr>
+      <tr><td>7 (large)</td><td>22.43</td><td><b>24.16</b> (&minus;0.003)</td><td><b>24.67</b></td><td>23.20</td></tr>
+      <tr><td><b>8</b></td><td><b>24.15</b></td><td>17.20 (+0.038)</td><td><b>22.01</b></td><td>17.46</td></tr>
+      <tr><td>18</td><td><b>22.60</b></td><td>17.47 (+0.018)</td><td><b>22.51</b></td><td>18.99</td></tr></table>
     <img loading="lazy" src="vehicles/b_pa123/shadow_car8.jpg" alt="vehicle 8 shadow" style="width:100%;border-radius:8px">
     <p class="note">Where the final background fine-tune changes the error (vs joint bg + shadows, mean over held-out frames).</p>
     <img loading="lazy" src="vehicles/b_pa123/bgfinal_gain_mean.jpg" alt="final bg fine-tune error change" style="width:100%;border-radius:8px">
@@ -102,5 +108,6 @@ fetch("vehicles.json?t=" + Date.now()).then((r) => r.json()).then((d) => {
   show(Object.keys(d)[0]);
 });
 </script>
+<script src="lens.js"></script>
 </body>
 </html>
