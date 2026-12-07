@@ -7,12 +7,12 @@
 <title>Learned Vehicles</title>
 <link rel="stylesheet" href="style.css?v=3">
 <style>
-.vgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 520px), 1fr)); gap: 12px; margin: 12px 0; }
+.vgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 1000px), 1fr)); gap: 12px; margin: 12px 0; }
 .vcard { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px; }
 .vcard img { width: 100%; height: auto; display: block; border-radius: 6px; }
 .vcard .meta { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); margin-top: 6px; }
 .vcard .meta b { color: var(--ink); }
-.tbl{border-collapse:collapse;margin:8px 0;font-size:14px}.tbl td,.tbl th{border:1px solid #8884;padding:4px 10px;text-align:left}
+.tbl{border-collapse:collapse;margin:8px 0;font-size:16px}.tbl td,.tbl th{border:1px solid #8884;padding:4px 10px;text-align:left}
 </style>
 </head>
 <body>
@@ -73,6 +73,15 @@
       <tr><td><b>8</b></td><td><b>24.15</b></td><td>17.20 (+0.038)</td><td><b>22.01</b></td><td>17.46</td></tr>
       <tr><td>18</td><td><b>22.60</b></td><td>17.47 (+0.018)</td><td><b>22.51</b></td><td>18.99</td></tr></table>
     <img loading="lazy" src="vehicles/b_pa123/shadow_car8.jpg" alt="vehicle 8 shadow" style="width:100%;border-radius:8px">
+    <div class="bar"><h2>Shadow models on one vehicle (vehicle 8, PandaSet 123)</h2></div>
+    <p class="note">Shadow learned on the train frames over the no-shadow composite (darkening of the background only), evaluated on held-out frames. Vehicle 8 is seen end-on from 20&ndash;40 m: its reconstruction is a thin shell (1.7 &times; 1.15 m footprint), and rays under its bumper meet the road metres further on, so a shadow fixed on the road in the car frame does not land on the same pixels from frame to frame (correlation of a frame's back-projected darkening with the next frame: 0.03&ndash;0.12). The silhouette-relative model puts the shadow texture in image coordinates attached to the rendered car's bottom edge (across = car width, down = car widths below the edge), shared by all frames.</p>
+    <table class="tbl"><tr><th>Model (held-out, below the car)</th><th>PSNR</th></tr>
+      <tr><td>Ours, no shadow</td><td>15.83</td></tr><tr><td>Current shadow stage</td><td>17.20</td></tr>
+      <tr><td>Road texture in the car frame (3D ground plane)</td><td>17.05</td></tr><tr><td>Geometric shape: car Gaussians dropped on the road along a sun direction</td><td>16.14</td></tr>
+      <tr><td><b>Silhouette-relative texture</b></td><td><b>18.85</b></td></tr>
+      <tr><td>Bound: best smooth darkening per pixel from GT (7 px)</td><td>19.61</td></tr><tr><td>Bound: best darkening per pixel from GT</td><td>22.91</td></tr>
+      <tr><td>AD-GS</td><td>24.15</td></tr></table>
+    <img loading="lazy" src="vehicles/b_pa123/shadow_models_car8.jpg" alt="vehicle 8 shadow models" style="width:100%;border-radius:8px">
     <p class="note">Where the final background fine-tune changes the error (vs joint bg + shadows, mean over held-out frames).</p>
     <img loading="lazy" src="vehicles/b_pa123/bgfinal_gain_mean.jpg" alt="final bg fine-tune error change" style="width:100%;border-radius:8px">
   </section>
