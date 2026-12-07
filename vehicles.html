@@ -65,6 +65,8 @@
     <img loading="lazy" src="vehicles/b_pa123/ringdiag_0.jpg" alt="ring diagnosis frame A" style="width:100%;border-radius:8px">
     <img loading="lazy" src="vehicles/b_pa123/ringdiag_1.jpg" alt="ring diagnosis frame B" style="width:100%;border-radius:8px;margin-top:8px">
     <img loading="lazy" src="vehicles/b_pa123/ringdiag_2.jpg" alt="ring diagnosis frame C" style="width:100%;border-radius:8px;margin-top:8px">
+    <p class="note">Problem car for shadows: vehicle 8 (white SUV ahead, 61 train / 19 held-out frames). Held-out ring split: below the car (road / shadow) ours + shadow 17.20 dB (signed +0.038, too bright) vs AD-GS 24.15; around the car (background in the ring) 17.46 vs 22.01. For comparison vehicles 4 / 7 below: ours 23.8 / 24.2 vs AD-GS 19.7 / 22.4. Columns: GT, masks, bg only, AD-GS, ours without / with shadow (ring PSNR of the crop), error maps.</p>
+    <img loading="lazy" src="vehicles/b_pa123/shadow_car8.jpg" alt="vehicle 8 shadow" style="width:100%;border-radius:8px">
     <p class="note">Where the final background fine-tune changes the error (vs joint bg + shadows, mean over held-out frames).</p>
     <img loading="lazy" src="vehicles/b_pa123/bgfinal_gain_mean.jpg" alt="final bg fine-tune error change" style="width:100%;border-radius:8px">
   </section>
